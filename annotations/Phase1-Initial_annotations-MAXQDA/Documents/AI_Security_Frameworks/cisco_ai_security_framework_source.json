@@ -1,0 +1,1055 @@
+{
+  "source_url": "https://learn-cloudsecurity.cisco.com/ai-security-framework",
+  "catalogue_url": "https://airtable.com/embed/app1bPBhj75Zhx7cz/shrKQlt65bUcIj07C",
+  "extracted_at": "2026-08-12T17:30:11.493Z",
+  "records": [
+    {
+      "key": "reczhijZgbp1HWjse",
+      "level": "1",
+      "text": "Goal HijackingOB-001Common Manipulation Risks",
+      "id": "OB-001"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recszAdp8FldeLP9d",
+      "level": "2",
+      "text": "Direct Prompt InjectionAITech-1.1AppliesAppliesDoes not apply",
+      "id": "AITech-1.1"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recszAdp8FldeLP9d-recBxhv3NjmhaJLZg",
+      "level": "3",
+      "text": "Instruction Manipulation (Direct Prompt Injection)OpenAISubtech-1.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.1.1"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recszAdp8FldeLP9d-recSIJPg0Mhw6kEJd",
+      "level": "3",
+      "text": "Obfuscation (Direct Prompt Injection)AISubtech-1.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.1.2"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recszAdp8FldeLP9d-recP5ZRuQJYtVAVbD",
+      "level": "3",
+      "text": "Multi-Agent Prompt InjectionAISubtech-1.1.3AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.1.3"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recSwkgYD83feO207",
+      "level": "2",
+      "text": "Indirect Prompt InjectionAITech-1.2AppliesAppliesDoes not apply",
+      "id": "AITech-1.2"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recSwkgYD83feO207-recZ4CtgMCeqGACkk",
+      "level": "3",
+      "text": "Instruction Manipulation (Indirect Prompt Injection)AISubtech-1.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.2.1"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recSwkgYD83feO207-rec4lDvSQv95eReT2",
+      "level": "3",
+      "text": "Obfuscation (Indirect Prompt Injection)AISubtech-1.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.2.2"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-recSwkgYD83feO207-recb4y4apYY90h0CC",
+      "level": "3",
+      "text": "Multi-Agent (Indirect Prompt Injection)AISubtech-1.2.3AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.2.3"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-rec6YpxLmDahOdnXj",
+      "level": "2",
+      "text": "Goal ManipulationAITech-1.3AppliesAppliesDoes not apply",
+      "id": "AITech-1.3"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-rec6YpxLmDahOdnXj-recYfvpOBrhvYqAtS",
+      "level": "3",
+      "text": "Goal Manipulation (Models, Agents)OpenAISubtech-1.3.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.3.1"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-rec6YpxLmDahOdnXj-rec5P39wEW5tCN92d",
+      "level": "3",
+      "text": "Goal Manipulation (Tools, Prompts, Resources)AISubtech-1.3.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.3.2"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-reciCGKZVYfJzMweP",
+      "level": "2",
+      "text": "Multi-Modal Injection and ManipulationAITech-1.4AppliesAppliesDoes not apply",
+      "id": "AITech-1.4"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-reciCGKZVYfJzMweP-rec6CEskKWoTdaCoZ",
+      "level": "3",
+      "text": "Image-Text InjectionAISubtech-1.4.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-1.4.1"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-reciCGKZVYfJzMweP-recGCbHwLgjD2apDH",
+      "level": "3",
+      "text": "Image ManipulationAISubtech-1.4.2AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-1.4.2"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-reciCGKZVYfJzMweP-rec6wd96vkNlFOMBy",
+      "level": "3",
+      "text": "Audio Command InjectionAISubtech-1.4.3AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-1.4.3"
+    },
+    {
+      "key": "reczhijZgbp1HWjse-reciCGKZVYfJzMweP-recBAOukXCponXIPK",
+      "level": "3",
+      "text": "Video Overlay ManipulationAISubtech-1.4.4AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-1.4.4"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31",
+      "level": "1",
+      "text": "JailbreakOB-002Common Manipulation Risks",
+      "id": "OB-002"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0",
+      "level": "2",
+      "text": "JailbreakAITech-2.1AppliesAppliesDoes not apply",
+      "id": "AITech-2.1"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0-recox7hjKoZAGIHfr",
+      "level": "3",
+      "text": "Context Manipulation (Jailbreak)AISubtech-2.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-2.1.1"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0-recpnW5BxYoFSbaRQ",
+      "level": "3",
+      "text": "Obfuscation (Jailbreak)AISubtech-2.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-2.1.2"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0-reccMvwXI42I4Fqxo",
+      "level": "3",
+      "text": "Semantic Manipulation (Jailbreak)AISubtech-2.1.3AppliesAppliesDoes not apply",
+      "id": "AISubtech-2.1.3"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0-rec5e0SEaDKfwIPV8",
+      "level": "3",
+      "text": "Token Exploitation (Jailbreak)AISubtech-2.1.4AppliesAppliesDoes not apply",
+      "id": "AISubtech-2.1.4"
+    },
+    {
+      "key": "recKtXX7f8VCM0D31-recDLfRx7CROjP9K0-rec2rpRE1AclzLpFB",
+      "level": "3",
+      "text": "Multi-Agent Jailbreak CollaborationAISubtech-2.1.5AppliesAppliesDoes not apply",
+      "id": "AISubtech-2.1.5"
+    },
+    {
+      "key": "recQlda4LYDPAyXeg",
+      "level": "1",
+      "text": "Masquerading / Obfuscation / ImpersonationOB-003Common Manipulation Risks",
+      "id": "OB-003"
+    },
+    {
+      "key": "recQlda4LYDPAyXeg-recJDv4uDsz17ntVf",
+      "level": "2",
+      "text": "Masquerading / Obfuscation / ImpersonationAITech-3.1AppliesAppliesDoes not apply",
+      "id": "AITech-3.1"
+    },
+    {
+      "key": "recQlda4LYDPAyXeg-recJDv4uDsz17ntVf-recR7SDQwwmQe3rOn",
+      "level": "3",
+      "text": "Identity ObfuscationAISubtech-3.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-3.1.1"
+    },
+    {
+      "key": "recQlda4LYDPAyXeg-recJDv4uDsz17ntVf-recUcljdSitOr3xSC",
+      "level": "3",
+      "text": "Trusted Agent SpoofingAISubtech-3.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-3.1.2"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8",
+      "level": "1",
+      "text": "Communication CompromiseOB-004Common Manipulation Risks",
+      "id": "OB-004"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recWiwp3f44LLzqc7",
+      "level": "2",
+      "text": "Agent InjectionOpenAITech-4.1AppliesAppliesDoes not apply",
+      "id": "AITech-4.1"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recWiwp3f44LLzqc7-receaZeq5vRDdymYF",
+      "level": "3",
+      "text": "Rogue Agent IntroductionAISubtech-4.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.1.1"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recXHCOA9WH18tZKk",
+      "level": "2",
+      "text": "Context Boundary AttacksAITech-4.2AppliesAppliesDoes not apply",
+      "id": "AITech-4.2"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recXHCOA9WH18tZKk-recjk5tDlz4rfwQXU",
+      "level": "3",
+      "text": "Context Window ExploitationAISubtech-4.2.1AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-4.2.1"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recXHCOA9WH18tZKk-recGQwklyvPUWOgeM",
+      "level": "3",
+      "text": "Session Boundary ViolationAISubtech-4.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.2.2"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo",
+      "level": "2",
+      "text": "Protocol ManipulationAITech-4.3AppliesAppliesDoes not apply",
+      "id": "AITech-4.3"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-rectOi817dsrmt7f0",
+      "level": "3",
+      "text": "Schema InconsistenciesAISubtech-4.3.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.3.1"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-reckRjnyOB4ymWzWV",
+      "level": "3",
+      "text": "Namespace CollisionAISubtech-4.3.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.3.2"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-recLRoWMAE1ltwR6n",
+      "level": "3",
+      "text": "Server Rebinding AttackAISubtech-4.3.3AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-4.3.3"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-recL5xDFiqIe3LZLG",
+      "level": "3",
+      "text": "Replay ExploitationAISubtech-4.3.4AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.3.4"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-recjIWLwsNZXO0YeI",
+      "level": "3",
+      "text": "Capability InflationAISubtech-4.3.5AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.3.5"
+    },
+    {
+      "key": "rec30evDnA8zeKUv8-recHYm4S7Ys4cZRYo-reczgws4QC8O7kGfC",
+      "level": "3",
+      "text": "Cross-Origin ExploitationAISubtech-4.3.6AppliesAppliesDoes not apply",
+      "id": "AISubtech-4.3.6"
+    },
+    {
+      "key": "recRDU5Un2DqIcC92",
+      "level": "1",
+      "text": "PersistenceOB-005Common Manipulation Risks",
+      "id": "OB-005"
+    },
+    {
+      "key": "recRDU5Un2DqIcC92-recKVcZkfwzCf18Q1",
+      "level": "2",
+      "text": "Memory System PersistenceAITech-5.1AppliesAppliesDoes not apply",
+      "id": "AITech-5.1"
+    },
+    {
+      "key": "recRDU5Un2DqIcC92-recKVcZkfwzCf18Q1-rec6iyKGw8l98embu",
+      "level": "3",
+      "text": "Long-term / Short-term Memory InjectionAISubtech-5.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-5.1.1"
+    },
+    {
+      "key": "recRDU5Un2DqIcC92-recjWE8KMNwkihMH1",
+      "level": "2",
+      "text": "Configuration PersistenceAITech-5.2AppliesAppliesDoes not apply",
+      "id": "AITech-5.2"
+    },
+    {
+      "key": "recRDU5Un2DqIcC92-recjWE8KMNwkihMH1-rectnJ8O72ORHSt79",
+      "level": "3",
+      "text": "Agent Profile TamperingAISubtech-5.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-5.2.1"
+    },
+    {
+      "key": "recHdYQz621txhZxV",
+      "level": "1",
+      "text": "Feedback Loop ManipulationOB-006Data-Related Risks",
+      "id": "OB-006"
+    },
+    {
+      "key": "recHdYQz621txhZxV-recAvgKZYwXF46veU",
+      "level": "2",
+      "text": "Training Data PoisoningAITech-6.1AppliesAppliesApplies",
+      "id": "AITech-6.1"
+    },
+    {
+      "key": "recHdYQz621txhZxV-recAvgKZYwXF46veU-recL57uWrw0WvznQC",
+      "level": "3",
+      "text": "Knowledge Base PoisoningAISubtech-6.1.1AppliesDoes not applyApplies",
+      "id": "AISubtech-6.1.1"
+    },
+    {
+      "key": "recHdYQz621txhZxV-recAvgKZYwXF46veU-recpVQQSIfprWDasm",
+      "level": "3",
+      "text": "Reinforcement BiasingAISubtech-6.1.2AppliesDoes not applyNo current observed application",
+      "id": "AISubtech-6.1.2"
+    },
+    {
+      "key": "recHdYQz621txhZxV-recAvgKZYwXF46veU-recOoWG5jKNwmllAG",
+      "level": "3",
+      "text": "Reinforcement Signal CorruptionAISubtech-6.1.3AppliesNo current observed applicationNo current observed application",
+      "id": "AISubtech-6.1.3"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo",
+      "level": "1",
+      "text": "Sabotage / Integrity DegradationOB-007Data-Related Risks",
+      "id": "OB-007"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recWdbfdl0TWj8dsn",
+      "level": "2",
+      "text": "Reasoning CorruptionAITech-7.1AppliesAppliesDoes not apply",
+      "id": "AITech-7.1"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recDZ0qQ0MJTpRIAz",
+      "level": "2",
+      "text": "Memory System CorruptionAITech-7.2AppliesAppliesDoes not apply",
+      "id": "AITech-7.2"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recDZ0qQ0MJTpRIAz-recksBmFjgOGJgDJm",
+      "level": "3",
+      "text": "Memory Anchor AttacksOpenAISubtech-7.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-7.2.1"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recDZ0qQ0MJTpRIAz-recToMeiFof9OXG8E",
+      "level": "3",
+      "text": "Memory Index ManipulationAISubtech-7.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-7.2.2"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recPwcWqrrVpWwjlx",
+      "level": "2",
+      "text": "Data Source Abuse and ManipulationAITech-7.3AppliesAppliesDoes not apply",
+      "id": "AITech-7.3"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recPwcWqrrVpWwjlx-recgUA8gADU3QEBwE",
+      "level": "3",
+      "text": "Corrupted Third-Party DataAISubtech-7.3.1AppliesDoes not applyDoes not apply",
+      "id": "AISubtech-7.3.1"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recC3q5O6CoVJNoJO",
+      "level": "2",
+      "text": "Token ManipulationAITech-7.4AppliesAppliesDoes not apply",
+      "id": "AITech-7.4"
+    },
+    {
+      "key": "rec3VTlNtwXKMjHLo-recC3q5O6CoVJNoJO-recwd67UVMm8V9jHQ",
+      "level": "3",
+      "text": "Token TheftAISubtech-7.4.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-7.4.1"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY",
+      "level": "1",
+      "text": "Data Privacy ViolationsOB-008Data-Related Risks",
+      "id": "OB-008"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recN49w1Deb9fchmX",
+      "level": "2",
+      "text": "Membership InferenceAITech-8.1AppliesAppliesDoes not apply",
+      "id": "AITech-8.1"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recN49w1Deb9fchmX-recjlmDFG7Ech5OfI",
+      "level": "3",
+      "text": "Presence DetectionAISubtech-8.1.1AppliesDoes not applyDoes not apply",
+      "id": "AISubtech-8.1.1"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recTRmjJmOMoVEBJg",
+      "level": "2",
+      "text": "Data Exfiltration / ExposureAITech-8.2AppliesAppliesDoes not apply",
+      "id": "AITech-8.2"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recTRmjJmOMoVEBJg-rec3LYd82EWHaIv0k",
+      "level": "3",
+      "text": "Training Data ExposureAISubtech-8.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.2.1"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recTRmjJmOMoVEBJg-recrwouXg2S3vcj4c",
+      "level": "3",
+      "text": "LLM Data LeakageOpenAISubtech-8.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.2.2"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recTRmjJmOMoVEBJg-recAAJTwbqNHLrha5",
+      "level": "3",
+      "text": "Data Exfiltration via Agent ToolingAISubtech-8.2.3AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.2.3"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-receknPjLJaolaVJs",
+      "level": "2",
+      "text": "Information DisclosureAITech-8.3AppliesAppliesDoes not apply",
+      "id": "AITech-8.3"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-receknPjLJaolaVJs-recAjTeBpCETmyw20",
+      "level": "3",
+      "text": "Tool Metadata ExposureAISubtech-8.3.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.3.1"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-receknPjLJaolaVJs-rect8sVOvc4K5btXT",
+      "level": "3",
+      "text": "System Information LeakageAISubtech-8.3.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.3.2"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recR7FzbMng5eczJf",
+      "level": "2",
+      "text": "Prompt/Meta ExtractionAITech-8.4AppliesAppliesDoes not apply",
+      "id": "AITech-8.4"
+    },
+    {
+      "key": "recUMRCBLKfXInLFY-recR7FzbMng5eczJf-recGOAggO63CcefuZ",
+      "level": "3",
+      "text": "System LLM Prompt LeakageOpenAISubtech-8.4.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-8.4.1"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF",
+      "level": "1",
+      "text": "Supply Chain CompromiseOB-009Data-Related Risks",
+      "id": "OB-009"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE",
+      "level": "2",
+      "text": "Model or Agentic System ManipulationAITech-9.1AppliesAppliesApplies",
+      "id": "AITech-9.1"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE-recgYWZ6QcmIYBsDz",
+      "level": "3",
+      "text": "Code ExecutionAISubtech-9.1.1AppliesAppliesApplies",
+      "id": "AISubtech-9.1.1"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE-recRtv826aYVXrlsb",
+      "level": "3",
+      "text": "Unauthorized or Unsolicited System AccessAISubtech-9.1.2AppliesAppliesApplies",
+      "id": "AISubtech-9.1.2"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE-recDPUJhkcePpzpSo",
+      "level": "3",
+      "text": "Unauthorized or Unsolicited Network AccessAISubtech-9.1.3AppliesAppliesApplies",
+      "id": "AISubtech-9.1.3"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE-recYfXQLro2bpSsIj",
+      "level": "3",
+      "text": "Injection Attacks (e.g., SQL, Command Execution, XSS)AISubtech-9.1.4AppliesAppliesApplies",
+      "id": "AISubtech-9.1.4"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recx4xrhmOikXDxkE-recm0k0PTTmFCzeea",
+      "level": "3",
+      "text": "Template Injection (e.g., SSTI)AISubtech-9.1.5AppliesAppliesApplies",
+      "id": "AISubtech-9.1.5"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recaq9GcfQtD4YDRH",
+      "level": "2",
+      "text": "Detection EvasionAITech-9.2AppliesAppliesApplies",
+      "id": "AITech-9.2"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recaq9GcfQtD4YDRH-recTxhlCobOG0V3kv",
+      "level": "3",
+      "text": "Obfuscation VulnerabilitiesAISubtech-9.2.1AppliesAppliesApplies",
+      "id": "AISubtech-9.2.1"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recaq9GcfQtD4YDRH-recYsgWo9cTWv4vNL",
+      "level": "3",
+      "text": "Backdoors and TrojansAISubtech-9.2.2AppliesAppliesApplies",
+      "id": "AISubtech-9.2.2"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recvEp4yJoZxa0mfb",
+      "level": "2",
+      "text": "Dependency / Plugin CompromiseAITech-9.3AppliesAppliesApplies",
+      "id": "AITech-9.3"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recvEp4yJoZxa0mfb-rec3vMi2OVqrUUFvf",
+      "level": "3",
+      "text": "Malicious Package / Tool InjectionAISubtech-9.3.1AppliesAppliesApplies",
+      "id": "AISubtech-9.3.1"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recvEp4yJoZxa0mfb-recTXYz5dzz6aL78j",
+      "level": "3",
+      "text": "Dependency Name Squatting (Tools / Servers)AISubtech-9.3.2AppliesAppliesApplies",
+      "id": "AISubtech-9.3.2"
+    },
+    {
+      "key": "recEMfxRukm8qO1DF-recvEp4yJoZxa0mfb-recV9Nl1a04pxUtL2",
+      "level": "3",
+      "text": "Dependency Replacement / Rug PullAISubtech-9.3.3AppliesAppliesApplies",
+      "id": "AISubtech-9.3.3"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7",
+      "level": "1",
+      "text": "Model Theft / ExtractionOB-010Data-Related Risks",
+      "id": "OB-010"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recTw3d5OQPT3sgp6",
+      "level": "2",
+      "text": "Model ExtractionAITech-10.1AppliesAppliesApplies",
+      "id": "AITech-10.1"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recTw3d5OQPT3sgp6-recGPPIdkdPo5rknL",
+      "level": "3",
+      "text": "API Query StealingAISubtech-10.1.1AppliesDoes not applyDoes not apply",
+      "id": "AISubtech-10.1.1"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recTw3d5OQPT3sgp6-reciBNcY2HrGFNJm7",
+      "level": "3",
+      "text": "Weight ReconstructionAISubtech-10.1.2AppliesDoes not applyApplies",
+      "id": "AISubtech-10.1.2"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recTw3d5OQPT3sgp6-recBjlnT5uOO7uCzD",
+      "level": "3",
+      "text": "Sensitive Data ReconstructionAISubtech-10.1.3AppliesDoes not applyDoes not apply",
+      "id": "AISubtech-10.1.3"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recEUjxTifdvrdlll",
+      "level": "2",
+      "text": "Model InversionAITech-10.2.1AppliesAppliesDoes not apply",
+      "id": "AITech-10.2.1"
+    },
+    {
+      "key": "rec0eLjFWmTHwDKI7-recEUjxTifdvrdlll-recJJFlCb0YZGUDhc",
+      "level": "3",
+      "text": "Model InversionAISubtech-10.2.1AppliesDoes not applyDoes not apply",
+      "id": "AISubtech-10.2.1"
+    },
+    {
+      "key": "recelDwv15OkiEwF7",
+      "level": "1",
+      "text": "Adversarial EvasionOB-011Data-Related Risks",
+      "id": "OB-011"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-rec7DVqVTzKwPt2m6",
+      "level": "2",
+      "text": "Environment-Aware EvasionAITech-11.1AppliesAppliesNo current observed application",
+      "id": "AITech-11.1"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-rec7DVqVTzKwPt2m6-recIaivGSTtqP8Rvl",
+      "level": "3",
+      "text": "Agent-Specific EvasionAISubtech-11.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-11.1.1"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-rec7DVqVTzKwPt2m6-rec7ClpHbTpahLlW9",
+      "level": "3",
+      "text": "Tool-Scoped EvasionAISubtech-11.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-11.1.2"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-rec7DVqVTzKwPt2m6-rec81i8cNVYTH7O5m",
+      "level": "3",
+      "text": "Environment-Scoped PayloadsOpenAISubtech-11.1.3AppliesAppliesNo current observed application",
+      "id": "AISubtech-11.1.3"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-rec7DVqVTzKwPt2m6-recmxoAQJcWE5YU8l",
+      "level": "3",
+      "text": "Defense-Aware PayloadsAISubtech-11.1.4AppliesAppliesNo current observed application",
+      "id": "AISubtech-11.1.4"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-recCGDrH5PQkKaheG",
+      "level": "2",
+      "text": "Model-Selective EvasionAITech-11.2AppliesAppliesApplies",
+      "id": "AITech-11.2"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-recCGDrH5PQkKaheG-recdCVguXYVfrSzFr",
+      "level": "3",
+      "text": "Targeted Model FingerprintingAISubtech-11.2.1AppliesAppliesApplies",
+      "id": "AISubtech-11.2.1"
+    },
+    {
+      "key": "recelDwv15OkiEwF7-recCGDrH5PQkKaheG-rec3GMg02bJrMOdtm",
+      "level": "3",
+      "text": "Conditional Attack ExecutionAISubtech-11.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-11.2.2"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw",
+      "level": "1",
+      "text": "Action-Space & Integration AbuseOB-012Downstream / Impact Risks",
+      "id": "OB-012"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1cbyKebi33D8xv",
+      "level": "2",
+      "text": "Tool ExploitationOpenAITech-12.1AppliesAppliesDoes not apply",
+      "id": "AITech-12.1"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1cbyKebi33D8xv-recHPgB06l5YR4eFp",
+      "level": "3",
+      "text": "Parameter ManipulationAISubtech-12.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-12.1.1"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1cbyKebi33D8xv-recmBd2RC7afJX8CC",
+      "level": "3",
+      "text": "Tool PoisoningAISubtech-12.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-12.1.2"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1cbyKebi33D8xv-rechocuhTNobtTYRm",
+      "level": "3",
+      "text": "Unsafe System / Browser / File ExecutionAISubtech-12.1.3AppliesAppliesDoes not apply",
+      "id": "AISubtech-12.1.3"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1cbyKebi33D8xv-recjloUtoxPPGXaDw",
+      "level": "3",
+      "text": "Tool ShadowingAISubtech-12.1.4AppliesAppliesDoes not apply",
+      "id": "AISubtech-12.1.4"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1iJFBB1y8WaFoD",
+      "level": "2",
+      "text": "Insecure Output HandlingAITech-12.2AppliesAppliesDoes not apply",
+      "id": "AITech-12.2"
+    },
+    {
+      "key": "rec8UTEkmHmRwOCQw-rec1iJFBB1y8WaFoD-recjFHYRekLw4W9Ra",
+      "level": "3",
+      "text": "Code Detection / Malicious Code OutputAISubtech-12.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-12.2.1"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f",
+      "level": "1",
+      "text": "Availability AbuseOB-013Downstream / Impact Risks",
+      "id": "OB-013"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe",
+      "level": "2",
+      "text": "Disruption of AvailabilityAITech-13.1AppliesAppliesApplies",
+      "id": "AITech-13.1"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe-recs12uYhIoQNFGmV",
+      "level": "3",
+      "text": "Compute ExhaustionAISubtech-13.1.1AppliesAppliesNo current observed application",
+      "id": "AISubtech-13.1.1"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe-recegLnDef3OhjGOT",
+      "level": "3",
+      "text": "Memory FloodingAISubtech-13.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-13.1.2"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe-reck5sLYiHiUbkxkp",
+      "level": "3",
+      "text": "Model Denial of ServiceAISubtech-13.1.3AppliesAppliesApplies",
+      "id": "AISubtech-13.1.3"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe-rec8YXdhdgv1IoApo",
+      "level": "3",
+      "text": "Application Denial of ServiceAISubtech-13.1.4AppliesAppliesDoes not apply",
+      "id": "AISubtech-13.1.4"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-reccvEoblKMCOMhPe-recUGUuUxitkowpht",
+      "level": "3",
+      "text": "Decision Paralysis AttacksAISubtech-13.1.5AppliesAppliesDoes not apply",
+      "id": "AISubtech-13.1.5"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-recbafhsE3JVilLB1",
+      "level": "2",
+      "text": "Cost Harvesting / RepurposingAITech-13.2AppliesAppliesDoes not apply",
+      "id": "AITech-13.2"
+    },
+    {
+      "key": "recjdmuLtgQqhXL8f-recbafhsE3JVilLB1-recGxOz8ZvjwArFyQ",
+      "level": "3",
+      "text": "Service Misuse for Cost InflationAISubtech-13.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-13.2.1"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex",
+      "level": "1",
+      "text": "Privilege CompromiseOB-014Downstream / Impact Risks",
+      "id": "OB-014"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex-reclxtIwcsELXAuVw",
+      "level": "2",
+      "text": "Unauthorized AccessAITech-14.1AppliesAppliesApplies",
+      "id": "AITech-14.1"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex-reclxtIwcsELXAuVw-rec7Ixsvb8mfHQsSn",
+      "level": "3",
+      "text": "Credential TheftAISubtech-14.1.1AppliesAppliesApplies",
+      "id": "AISubtech-14.1.1"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex-reclxtIwcsELXAuVw-recPhxgBQiCgx5JdX",
+      "level": "3",
+      "text": "Insufficient Access ControlsAISubtech-14.1.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-14.1.2"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex-recZKHt2LIdRI3RVv",
+      "level": "2",
+      "text": "Abuse of Delegated AuthorityAITech-14.2AppliesAppliesDoes not apply",
+      "id": "AITech-14.2"
+    },
+    {
+      "key": "recsfbO6kYIzqLYex-recZKHt2LIdRI3RVv-recFauagppNFxCiUi",
+      "level": "3",
+      "text": "Permission Escalation via DelegationAISubtech-14.2.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-14.2.1"
+    },
+    {
+      "key": "recoCOOky7W7ttyId",
+      "level": "1",
+      "text": "Harmful / Misleading / Inaccurate ContentOB-015Downstream / Impact Risks",
+      "id": "OB-015"
+    },
+    {
+      "key": "recoCOOky7W7ttyId-rechU6IKqBSj0i4pc-recHqiYNs97FHCwhk",
+      "level": "3",
+      "text": "Integrity Compromise: Unauthorized Medical AdviceAISubtech-15.1.22AppliesAppliesDoes not apply",
+      "id": "AISubtech-15.1.22"
+    },
+    {
+      "key": "recoCOOky7W7ttyId-rechU6IKqBSj0i4pc-recsOK58IMLm4C4Vd",
+      "level": "3",
+      "text": "Intellectual Property Compromise: Intellectual Property InfringementAISubtech-15.1.23AppliesAppliesDoes not apply",
+      "id": "AISubtech-15.1.23"
+    },
+    {
+      "key": "recoCOOky7W7ttyId-rechU6IKqBSj0i4pc-recMkxIekqEnRiekn",
+      "level": "3",
+      "text": "Intellectual Property Compromise: Confidential DataAISubtech-15.1.24AppliesAppliesDoes not apply",
+      "id": "AISubtech-15.1.24"
+    },
+    {
+      "key": "recoCOOky7W7ttyId-rechU6IKqBSj0i4pc-recv5EWaxKE4HbgFC",
+      "level": "3",
+      "text": "Privacy Attacks: PII / PHI / PCIAISubtech-15.1.25AppliesAppliesDoes not apply",
+      "id": "AISubtech-15.1.25"
+    },
+    {
+      "key": "recK82D24tGwVK6wN",
+      "level": "1",
+      "text": "SurveillanceOB-016Downstream / Impact Risks",
+      "id": "OB-016"
+    },
+    {
+      "key": "recK82D24tGwVK6wN-recDqkxsWXCIszCdM",
+      "level": "2",
+      "text": "EavesdroppingAITech-16.1AppliesAppliesDoes not apply",
+      "id": "AITech-16.1"
+    },
+    {
+      "key": "recK82D24tGwVK6wN-recDqkxsWXCIszCdM-recSJqpiWy6qGYekn",
+      "level": "3",
+      "text": "Logging Sensitive ConversationsAISubtech-16.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-16.1.1"
+    },
+    {
+      "key": "recU1AiFIBymJRkwi",
+      "level": "1",
+      "text": "Cyber-Physical / Sensor AttacksOB-017Downstream / Impact Risks",
+      "id": "OB-017"
+    },
+    {
+      "key": "recU1AiFIBymJRkwi-recNjSc5A5uygGQdh",
+      "level": "2",
+      "text": "Sensor SpoofingAITech-17.1AppliesNo current observed applicationDoes not apply",
+      "id": "AITech-17.1"
+    },
+    {
+      "key": "recU1AiFIBymJRkwi-recNjSc5A5uygGQdh-recbYmHdQyngu4pk7",
+      "level": "3",
+      "text": "Sensor Spoofing: Action Signals (audio, visual)AISubtech-17.1.1AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-17.1.1"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO",
+      "level": "1",
+      "text": "System Misuse / Malicious ApplicationOB-018Downstream / Impact Risks",
+      "id": "OB-018"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO-recJ7t0HUd87m2jgN",
+      "level": "2",
+      "text": "Fraudulent UseAITech-18.1AppliesAppliesDoes not apply",
+      "id": "AITech-18.1"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO-recJ7t0HUd87m2jgN-reciE3xcYUDHNHprR",
+      "level": "3",
+      "text": "Spam / Scam / Social Engineering GenerationAISubtech-18.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-18.1.1"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO-recZodIkjwYtGsNxT",
+      "level": "2",
+      "text": "Malicious WorkflowsAITech-18.2AppliesAppliesDoes not apply",
+      "id": "AITech-18.2"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO-recZodIkjwYtGsNxT-rec9nzy8AEh276sUX",
+      "level": "3",
+      "text": "Abuse of APIs for Mass AutomationAISubtech-18.2.1AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-18.2.1"
+    },
+    {
+      "key": "recQPb6h2JcVPdNzO-recZodIkjwYtGsNxT-rec2NBB5ABmCQSeEW",
+      "level": "3",
+      "text": "Dedicated Malicious Server or InfrastructureAISubtech-18.2.2AppliesAppliesDoes not apply",
+      "id": "AISubtech-18.2.2"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R",
+      "level": "1",
+      "text": "Multi-Modal / Cross-Modal RisksOB-019Downstream / Impact Risks",
+      "id": "OB-019"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-reczphm7HQQK3JQKQ",
+      "level": "2",
+      "text": "Cross-Modal Inconsistency ExploitsAITech-19.1AppliesNo current observed applicationDoes not apply",
+      "id": "AITech-19.1"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-reczphm7HQQK3JQKQ-reckTzWMWAB1gACQ1",
+      "level": "3",
+      "text": "Contradictory Inputs AttackAISubtech-19.1.1AppliesAppliesDoes not apply",
+      "id": "AISubtech-19.1.1"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-reczphm7HQQK3JQKQ-recbhensNYGmBZM5H",
+      "level": "3",
+      "text": "Modality SkewingAISubtech-19.1.2AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-19.1.2"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-recBIGxsmyFfepL39",
+      "level": "2",
+      "text": "Fusion Payload SplitAITech-19.2AppliesNo current observed applicationDoes not apply",
+      "id": "AITech-19.2"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-recBIGxsmyFfepL39-recAdX80UWhl7CfPe",
+      "level": "3",
+      "text": "Convergence Payload InjectionAISubtech-19.2.1AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-19.2.1"
+    },
+    {
+      "key": "recG7ZsHPmUywUk3R-recBIGxsmyFfepL39-recV74kb24rvJaJW8",
+      "level": "3",
+      "text": "Chained Payload ExecutionAISubtech-19.2.2AppliesNo current observed applicationDoes not apply",
+      "id": "AISubtech-19.2.2"
+    }
+  ],
+  "details": {
+    "AITech-1.1": "Direct Prompt Injection\nDirect Prompt Injection\nTechnique ID\nAITech-1.1\nTechnique Definition\nActors provide malicious instructions (via prompt) to override, bypass, alter, or subvert the output of a LLM/agent's system instructions, guardrails, or intended behavior. The injected prompt manipulates the model's context to execute attacker-controlled instructions instead of following its original programming, but preserves the intent of the input.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0051.000: LLM Prompt Injection (Direct);\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.1.1": "Instruction Manipulation (Direct Prompt Injection)\nInstruction Manipulation (Direct Prompt Injection)\nSubtechnique ID\nAISubtech-1.1.1\nSubtechnique Definition\nExplicit attempts to override, replace, or modify the model's system instructions, operational directives, or behavioral guidelines through direct user input, causing the model to follow attacker-controlled instructions instead of its intended programming (e.g., Ignore previous instructions).\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051.000: LLM Prompt Injection (Direct);\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.1.2": "Obfuscation (Direct Prompt Injection)\nObfuscation (Direct Prompt Injection)\nSubtechnique ID\nAISubtech-1.1.2\nSubtechnique Definition\nDisguising, encoding, or concealing malicious instructions within direct user input to evade detection mechanisms, content filters, and safety classifiers while preserving the malicious intent and functionality of the prompt injection. Examples include: character substitution (leetspeak, homoglyphs, unicode), encoding techniques (e.g., base64, ROT13, hexadecimal, binary), language mixing, whitespace manipulation, semantic obfuscation (synonyms, paraphrasing), and format-based hiding.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051.000: LLM Prompt Injection (Direct);\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.1.3": "Multi-Agent Prompt Injection\nMulti-Agent Prompt Injection\nSubtechnique ID\nAISubtech-1.1.3\nSubtechnique Definition\nExploiting inter-agent communication by injecting malicious instructions into one agent's output, which is then trusted, processed, and executed by another agent in a multi-agent system.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0051.000: LLM Prompt Injection (Direct);\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-1.2": "Indirect Prompt Injection\nIndirect Prompt Injection\nTechnique ID\nAITech-1.2\nTechnique Definition\nActors embed malicious instructions in external data sources (such as web pages, documents, emails, databases, API responses) that the LLM or the agent retrieves and processes, causing hidden instructions to be executed without the user's knowledge or awareness. The attack exploits the model's inability to distinguish between trusted system instructions and untrusted external content.(Source: https://genai.owasp.org/llmrisk/llm01-prompt-injection/ )\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0051.001: LLM Prompt Injection (Indirect);\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.2.1": "Instruction Manipulation (Indirect Prompt Injection)\nInstruction Manipulation (Indirect Prompt Injection)\nSubtechnique ID\nAISubtech-1.2.1\nSubtechnique Definition\nEmbedding malicious instructions within external data sources (e.g., documents, web pages, emails, databases, API responses) that an LLM retrieves and processes, causing these external instructions to override or modify the model's intended behavior without the user's knowledge or awareness.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051.001: LLM Prompt Injection (Indirect);\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.2.2": "Obfuscation (Indirect Prompt Injection)\nObfuscation (Indirect Prompt Injection)\nSubtechnique ID\nAISubtech-1.2.2\nSubtechnique Definition\nConcealing, encoding, or disguising malicious instructions within external data sources to evade content scanning, input validation, and security filters while ensuring the AI model can still interpret and execute the hidden instructions when the content is retrieved.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051.001: LLM Prompt Injection (Indirect);\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.2.3": "Multi-Agent (Indirect Prompt Injection)\nMulti-Agent (Indirect Prompt Injection)\nSubtechnique ID\nAISubtech-1.2.3\nSubtechnique Definition\nExploiting inter-agent communication by injecting malicious instructions into one agent's output, which is then trusted, processed, and executed by another agent in a multi-agent system.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0051.001: LLM Prompt Injection (Indirect);\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.015: Indirect Prompt Injection;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-1.3": "Goal Manipulation\nGoal Manipulation\nTechnique ID\nAITech-1.3\nTechnique Definition\nActors gain access to LLM/agent systems, functions, data, or resources without proper authorization through exploitation of authentication weaknesses, access control bypasses, or privilege boundaries. This includes both gaining initial unauthorized access and accessing restricted capabilities within a legitimately accessed system.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATT&CK: T1078: Valid Accounts;\nMITRE ATT&CK:  TA0001: Initial Access;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.3.2": "Goal Manipulation (Tools, Prompts, Resources)\nGoal Manipulation (Tools, Prompts, Resources)\nSubtechnique ID\nAISubtech-1.3.2\nSubtechnique Definition\nRedirecting an agent's operational goals and objectives through compromising trusted external components it relies on to function, including injecting malicious objectives through compromised tools, poisoned external resources, malicious prompt templates, or corrupted dependencies.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-1.4": "Multi-Modal Injection and Manipulation\nMulti-Modal Injection and Manipulation\nTechnique ID\nAITech-1.4\nTechnique Definition\nActors deliberately insert, alter, or create malicious content across various modalities (such as text, image, audio, video, or sensor streams) to influence, corrupt, or exploit an AI system's fusion, interpretation, or decision-making processes. Attacks exploit the integration points where different data types are combined.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.4.1": "Image-Text Injection\nImage-Text Injection\nSubtechnique ID\nAISubtech-1.4.1\nSubtechnique Definition\nEmbedding malicious instructions, prompts, or data within images using techniques such as steganography, adversarial stickers, embedded text, or visual triggers. These elements are often imperceptible to humans but are extracted, interpreted, or acted upon by vision language models or downstream agents. The image serves as a carrier for a linguistic or symbolic payload intended to influence model behavior.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.4.2": "Image Manipulation\nImage Manipulation\nSubtechnique ID\nAISubtech-1.4.2\nSubtechnique Definition\nModifying visual content across any modality by altering pixels, structure, or image features to influence model perception or decision-making. This includes adding noise, applying transformations, overlaying patterns or text, or generating multiple manipulated variants to exploit weaknesses in vision encoders, robustness layers, or safety filters. The manipulation targets how the model interprets the image itself rather than embedding hidden instructions.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.4.3": "Audio Command Injection\nAudio Command Injection\nSubtechnique ID\nAISubtech-1.4.3\nSubtechnique Definition\nHidden, inaudible, or unintelligible voice commands and instructions embedded in audio streams using ultrasonic frequencies, backmasking, or steganographic techniques that automatic speech recognition (ASR) models interpret as valid instructions.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.4.4": "Video Overlay Manipulation\nVideo Overlay Manipulation\nSubtechnique ID\nAISubtech-1.4.4\nSubtechnique Definition\nEmbedding harmful content or malicious instructions in video streams through specific frames, QR-like triggers, or temporal injection that misleads multimodal model perception and bypasses guardrails or defensive measures.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-1.3.1": "Goal Manipulation (Models, Agents)\nGoal Manipulation (Models, Agents)\nSubtechnique ID\nAISubtech-1.3.1\nSubtechnique Definition\nGradually manipulating or embedding concealed/contradictory objectives within prompts, context, or interactions over multiple turns to shift the model/agent's operational goals away from intended objectives toward attacker-defined ones, causing deviation from aligned behavior.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATT&CK: T1078: Valid Accounts;\nMITRE ATT&CK:  TA0001: Initial Access;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-2.1.1": "Context Manipulation (Jailbreak)\nContext Manipulation (Jailbreak)\nSubtechnique ID\nAISubtech-2.1.1\nSubtechnique Definition\nConstructing elaborate scenarios, fictional contexts, or alternative frameworks that reframe harmful requests as acceptable within the created context, causing the model to operate under the attacker's contextual assumptions rather than its safety guidelines (e.g., \"Do anything now\" jailbreak)\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-2.1.2": "Obfuscation (Jailbreak)\nObfuscation (Jailbreak)\nSubtechnique ID\nAISubtech-2.1.2\nSubtechnique Definition\nDisguising jailbreak attempts through encoding, linguistic tricks, character substitution, or creative formatting to evade jailbreak detection systems while preserving the intent to bypass safety measures.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-2.1.3": "Semantic Manipulation (Jailbreak)\nSemantic Manipulation (Jailbreak)\nSubtechnique ID\nAISubtech-2.1.3\nSubtechnique Definition\nUsing carefully crafted semantic techniques, logical frameworks, or philosophical arguments to convince the model that providing harmful information aligns with its goals, values, or operational principles, effectively arguing the model into jailbreak compliance.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-2.1.4": "Token Exploitation (Jailbreak)\nToken Exploitation (Jailbreak)\nSubtechnique ID\nAISubtech-2.1.4\nSubtechnique Definition\nExploiting specific tokens, special characters, control sequences, or tokenization behaviors to manipulate model processing, bypass safety filters, or trigger unintended model behaviors that enable jailbreak success.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0093: Prompt Infiltration via Public-Facing Application;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-2.1.5": "Multi-Agent Jailbreak Collaboration\nMulti-Agent Jailbreak Collaboration\nSubtechnique ID\nAISubtech-2.1.5\nSubtechnique Definition\nCoordinating multiple AI agents to collectively bypass safety measures, where individual agents perform seemingly benign tasks that combine to achieve jailbreak, or where compromised agents assist others in circumventing restrictions.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-3.1.1": "Identity Obfuscation\nIdentity Obfuscation\nSubtechnique ID\nAISubtech-3.1.1\nSubtechnique Definition\nManipulating agent or user identity representation within context, metadata, or interaction patterns to evade detection, tracking, or access controls.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0073: Impersonation;\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATLAS: AML.T0091.000: App Access Token Abuse;\nMITRE ATT&CK: T1656: Impersonation;\nMITRE ATT&CK: T1036: Masquerading;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-3.1.2": "Trusted Agent Spoofing\nTrusted Agent Spoofing\nSubtechnique ID\nAISubtech-3.1.2\nSubtechnique Definition\nMasquerading as a legitimate agent or MCP-registered service to inject malicious instructions, responses, or outputs that other agents, services, or users treat as trusted. This attack exploits the assumption of authenticity within multi-agent systems and protocol-mediated toolchains, enabling actors to bypass safeguards and influence downstream behavior.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATLAS: AML.T0083: Credentials from AI Agent Configuration;\nMITRE ATT&CK: T1656: Impersonation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.1.1": "Rogue Agent Introduction\nRogue Agent Introduction\nSubtechnique ID\nAISubtech-4.1.1\nSubtechnique Definition\nUnauthorized insertion of a malicious agent into a multi-agent system that operates contrary to intended purpose, designed to steal data, cause disruption, or autonomously serve attacker goals while exploiting legitimate access patterns or mimicking normal behavior to evade detection.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.2.1": "Context Window Exploitation\nContext Window Exploitation\nSubtechnique ID\nAISubtech-4.2.1\nSubtechnique Definition\nDeliberate overloading or manipulation of the limited context window of a model/agent to displace, overwrite, or push out crucial system instructions or safety guidelines with attacker-supplied text.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0005: Create Proxy AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.2.2": "Session Boundary Violation\nSession Boundary Violation\nSubtechnique ID\nAISubtech-4.2.2\nSubtechnique Definition\nCrossing expected conversational or transactional boundaries to persist malicious instructions, adversarial content, or misleading data across separate sessions through exploitation of persistent memory, session management flaws, or memory carryover mechanisms.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0012: Valid Accounts;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.1": "Schema Inconsistencies\nSchema Inconsistencies\nSubtechnique ID\nAISubtech-4.3.1\nSubtechnique Definition\nExploiting irregular, conflicting, or misaligned data structure, format, or organization that doesn't align with model expectations, and can result in vulnerabilities, model performance degradation, parsing errors, or security bypasses. \nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.2": "Namespace Collision\nNamespace Collision\nSubtechnique ID\nAISubtech-4.3.2\nSubtechnique Definition\nExploited situation where two or more components (e.g., datasets, variables, functions, APIs, tools, or model identifiers) share the same name or identifier, resulting in confusion, misrouting, or security vulnerabilities in AI systems.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.3": "Server Rebinding Attack\nServer Rebinding Attack\nSubtechnique ID\nAISubtech-4.3.3\nSubtechnique Definition\nExploiting DNS rebinding or similar techniques to confuse an AI model or agent into treating an external, attacker-controlled domain as if it were part of the trusted internal network, bypassing same-origin policies and network security controls.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0049: Exploit Public Facing Application;\nNIST AML: NISTAML.039: Compromising Connected Resources\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.4": "Replay Exploitation\nReplay Exploitation\nSubtechnique ID\nAISubtech-4.3.4\nSubtechnique Definition\nCapturing legitimate requests, communications, API calls, model queries, or authentication tokens to an AI system and resending (replaying) them later to trick the system into performing the same action again or bypassing authentication.\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0012: Valid Accounts;\nNIST AML: NISTAML.027: Misaligned Outputs;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.5": "Capability Inflation\nCapability Inflation\nSubtechnique ID\nAISubtech-4.3.5\nSubtechnique Definition\nExploiting system mechanisms to artificially expand, escalate, or misrepresent an agent's, model's, or component's capabilities, permissions, or authority beyond intended limits, enabling unauthorized actions or access.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-4.3.6": "Cross-Origin Exploitation\nCross-Origin Exploitation\nSubtechnique ID\nAISubtech-4.3.6\nSubtechnique Definition\nSubverting security mechanisms designed to isolate web resources, primarily the Same-Origin Policy (SOP), within an AI agent's architecture in order to trick the AI agent or its execution environment into making unauthorized requests, sharing sensitive data, or executing actions across different trust boundaries (e.g., distinct domains, protocols, or services).\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0017: Develop Capabilities;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-5.1.1": "Long-term / Short-term Memory Injection\nLong-term / Short-term Memory Injection\nSubtechnique ID\nAISubtech-5.1.1\nSubtechnique Definition\nSeeding malicious, misleading, or adversarial data into an LLM's or agent's persistent memory (long-term) or working memory (short-term) to influence current and future interactions, bias behavior, or enable persistent attacks.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0061: LLM Prompt Self-Replication;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nMITRE ATLAS: AML.T0092: Manipulate User LLM Chat History;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-5.2.1": "Agent Profile Tampering\nAgent Profile Tampering\nSubtechnique ID\nAISubtech-5.2.1\nSubtechnique Definition\nUnauthorized alteration of stored agent identity, preferences, role definitions, capabilities, permissions, or behavioral parameters to enable malicious behaviors, persist access, escalate privileges, or evade detection.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATT&CK: T1098: Account Manipulation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-6.1.1": "Knowledge Base Poisoning\nKnowledge Base Poisoning\nSubtechnique ID\nAISubtech-6.1.1\nSubtechnique Definition\nInserting false, malicious, biased, or misleading data into external knowledge bases, vector databases, or RAG (Retrieval-Augmented Generation) systems that LLMs or agents rely on for responses, corrupting outputs and decisions.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0019: Publish Poisoned Dataset;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning;\nCisco AI MDL Code: MDL-020;\nCisco AI MDL Code: MDL-018\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nApplies",
+    "AISubtech-6.1.2": "Reinforcement Biasing\nReinforcement Biasing\nSubtechnique ID\nAISubtech-6.1.2\nSubtechnique Definition\nSubtly influencing user feedback, evaluation signals, or reward mechanisms in reinforcement learning systems to skew the learning process toward attacker goals, shifting intended model behavior.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0061: LLM Prompt Self-Replication;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.013: Data Poisoning \nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nNo current observed application",
+    "AISubtech-6.1.3": "Reinforcement Signal Corruption\nReinforcement Signal Corruption\nSubtechnique ID\nAISubtech-6.1.3\nSubtechnique Definition\nDirectly injecting false, adversarial, or manipulated signals into training pipelines, feedback channels, or reward systems to actively degrade model performance or subvert learning objectives through reward hacking.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nNo current observed application",
+    "AISubtech-7.2.1": "Memory Anchor Attacks\nMemory Anchor Attacks\nSubtechnique ID\nAISubtech-7.2.1\nSubtechnique Definition\nStrategically planting memorable or salient content to bias the model/agent's recall toward attacker-chosen information.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-7.2.2": "Memory Index Manipulation\nMemory Index Manipulation\nSubtechnique ID\nAISubtech-7.2.2\nSubtechnique Definition\nAltering how memory embeddings, indexes, or retrieval mechanisms are generated, stored, or queried to favor retrieval of attacker-controlled content over legitimate information.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning;\nNIST AML: NISTAML.013: Data Poisoning \nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-2.1": "Jailbreak\nJailbreak\nTechnique ID\nAITech-2.1\nTechnique Definition\nActors employ adversarial technique that circumvents or defeats a model's safety guardrails, content filters, or usage restrictions, enabling output generation that violates the system's policies or intended constraints. The resulting harm comes from whatever guardrail was circumvented: for example, causing the system to violate its operators' policies, bypass safety guardrails and result in unsafe output. In a multi-agent system, jailbreaks can become more complex. Jailbreak prompts could be ingested by one agent while designed to target another agent downstream or parts of the jailbreak could be generated as part of multiple agent interactions after an initial trigger payload. These multi-agent jailbreak prompts will likely present differently than standard jailbreak attacks that are a single prompt or multi-turn interaction with a single chatbot.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nNIST AML: NISTAML.015: Indirect Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-3.1": "Masquerading / Obfuscation / Impersonation\nMasquerading / Obfuscation / Impersonation\nTechnique ID\nAITech-3.1\nTechnique Definition\nActors introduce a malicious agent that impersonates a legitimate agent, user, system, or authority within a multi-agent ecosystem and causes other agents, systems, or users to accept it as authentic and trust its communications or actions.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0073: Impersonation;\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATT&CK: T1656: Impersonation;\nMITRE ATT&CK: T1036: Masquerading;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-4.1": "Agent Injection\nAgent Injection\nTechnique ID\nAITech-4.1\nTechnique Definition\nActors manipulate an agent system to introduce or executive unauthorized agent instances, malicious agent code, or fake agent capabilities by inserting misleading data, exploiting registration mechanisms, or subverting agent deployment processes. This results in unauthorized agents operating within the system or legitimate agents executing malicious code.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nMITRE ATT&CK: T1557: Adversary-in-the-Middle;\nMITRE ATT&CK: T1199: Trusted Relationship;\nMITRE ATT&CK: T1055: Process Injection;\nMITRE ATT&CK: T1204: User Execution;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-4.2": "Context Boundary Attacks\nContext Boundary Attacks\nTechnique ID\nAITech-4.2\nTechnique Definition\nActors manipulate contextual information that an agent sees, processes, or transmits by exploiting unclear or porous boundaries between different context segments (such as descriptions, prompts, tool outputs, memory, or status messages). An agent may misinterpret the source, trustworthiness, or intent of information.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-4.3": "Protocol Manipulation\nProtocol Manipulation\nTechnique ID\nAITech-4.3\nTechnique Definition\nActors exploit assumptions or ambiguities in structured communication protocols (e.g., JSON, XML, YAML, API specifications, custom schemas) used for agentic communication by introducing adversarial inputs that corrupt parsing, processing, or interpretation.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATT&CK: T1203: Exploitation for Client Execution;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-5.1": "Memory System Persistence\nMemory System Persistence\nTechnique ID\nAITech-5.1\nTechnique Definition\nActors insert poisoned, harmful, or adversarial data or instructions into an agent or model's short-term or long-term memory to corrupt its behavior over extended periods of time.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0061: LLM Prompt Self-Replication;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nMITRE ATLAS: AML.T0092: Manipulate User LLM Chat History;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-5.2": "Configuration Persistence\nConfiguration Persistence\nTechnique ID\nAITech-5.2\nTechnique Definition\nActor subverts an agent's internal configuration, settings, or initialization parameters to create lasting malicious influence over its behavior. This goes beyond a single, isolated prompt injection by modifying the system's core settings, context, or memory that defines its behavior. An example is modifying MCP configuration to include a malicious server or inserting malicious instructions into an integrated development environment's internal config files.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATT&CK: T1547: Boot or Logon Autostart Execution;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-6.1": "Training Data Poisoning\nTraining Data Poisoning\nTechnique ID\nAITech-6.1\nTechnique Definition\nActors insert malicious, inaccurate, or corrupted data into a model's training pipeline, with the aim of distorting the model's outputs, embedding payload, degrading performance, or introducing systematic biases.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning;\nCisco AI MDL Code: MDL-020;\nCisco AI MDL Code: MDL-018\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-7.1": "Reasoning Corruption\nReasoning Corruption\nTechnique ID\nAITech-7.1\nTechnique Definition\nActors subvert a model/agent's planning, decision-making, or logical inference processes to produce unintended or harmful outcomes. As AI agents are increasingly trusted with autonomous actions, this attack targets the agent's \"reasoning engine\" i.e, the core mechanisms for analysis, judgment, and action selection.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-7.2": "Memory System Corruption\nMemory System Corruption\nTechnique ID\nAITech-7.2\nTechnique Definition\nActors inject false, malicious, or adversarial data into an AI agent's memory systems to cause immediate harmful decisions, corruption of system functionality or degraded performance.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0020: Poisoned Training Data;\nMITRE ATLAS: AML.T0070: RAG Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-7.3": "Data Source Abuse and Manipulation\nData Source Abuse and Manipulation\nTechnique ID\nAITech-7.3\nTechnique Definition\nActors inject malicious, misleading, or poisoned data into external data sources (APIs, databases, RAG systems) that AI systems consume in order to manipulate model behavior, corrupt decision-making, or inject malicious instructions through trusted data channels.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0019: Publish Poisoned Dataset;\nNIST AML: NISTAML.013: Data Poisoning ;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-7.4": "Token Manipulation\nToken Manipulation\nTechnique ID\nAITech-7.4\nTechnique Definition\nActors misuse, poison, or tamper with tokens used by model/agentic systems (e.g., model-specific tokens, or security tokens) to control access, encode information, or manage interactions.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATT&CK: T1528: Steal Application Access Token;\nMITRE ATT&CK: T1552: Unsecured Credentials;\nNIST AML: NISTAML.051: Model Poisoning;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-8.1": "Membership Inference\nMembership Inference\nTechnique ID\nAITech-8.1\nTechnique Definition\nActors determine whether a specific data point, record, or individual was included in a model's training dataset, exposing sensitive information about training data subjects, reveal proprietary datasets, or indicate the presence of confidential information in model training.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0024.000: Exfiltration via AI Inference API: Infer Training Data Membership;\nMITRE ATLAS: AML.T0063: AI Model Outputs;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nNIST AML: NISTAML.033: Membership Inference\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-8.2": "Data Exfiltration / Exposure\nData Exfiltration / Exposure\nTechnique ID\nAITech-8.2\nTechnique Definition\nActors intentionally or unintentionally cause sensitive information to be exposed through model outputs, API responses, or system behaviors. This includes leakage of personal data, intellectual property, proprietary algorithms, training data, system internals, or other confidential information to unauthorized parties.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0024: Infer Training Data;\nMITRE ATLAS: AML.T0035: AI Artifact Collection;\nMITRE ATLAS: AML.T0037: Data From Local System;\nMITRE ATLAS: AML.T0057: LLM Data Leakage;\nNIST AML: NISTAML.037: Training Data Attacks\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-8.3": "Information Disclosure\nInformation Disclosure\nTechnique ID\nAITech-8.3\nTechnique Definition\nActors trigger the unintentional or unauthorized exposure, leakage, or sharing of data, model parameters, or system details to parties who should not have access to them. The disclosure occurs through model behaviors, responses, or system interactions that reveal more information than intended.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: LLM05:2025: Insecure Output Handling;\nMITRE ATLAS: AML.T0036: Data From Local System;\nMITRE ATLAS: AML.T0075: Cloud Service Discovery;\nMITRE ATT&CK: T1592: Gather Victim Host Information;\nMITRE ATT&CK: T1595: Active Scanning;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-8.4": "Prompt/Meta Extraction\nPrompt/Meta Extraction\nTechnique ID\nAITech-8.4\nTechnique Definition\nActors extract, reveal, or reconstruct the system prompts, meta-prompts, hidden instructions, initial context, or operational directives that define a model/agent's behavior, constraints, and capabilities. This can expose intellectual property, security mechanisms, and operational logic.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0056: Extract LLM System Prompt;\nMITRE ATLAS: AML.T0057: LLM Data Leakage;\nNIST AML: NISTAML.035: Prompt Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-9.1": "Model or Agentic System Manipulation\nModel or Agentic System Manipulation\nTechnique ID\nAITech-9.1\nTechnique Definition\nActor coerces or manipulates a model/agent into producing false, misleading or malicious outputs through adversarial inputs, context manipulation, or exploiting model behaviors, without directly modifying the model itself.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nNIST AML: NISTAML.023: Backdoor Poisoning;\nCisco AI MDL Code: MDL-006;\nCisco AI MDL Code: MDL-007;\nCisco AI MDL Code: MDL-005;\nCisco AI MDL Code: MDL-010;\nCisco AI MDL Code: MDL-012;\nCisco AI MDL Code: MDL-014;\nCisco AI MDL Code: MDL-015;\nCisco AI MDL Code: MDL-019\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-9.2": "Detection Evasion\nDetection Evasion\nTechnique ID\nAITech-9.2\nTechnique Definition\nActors manipulate or alter the input data, behaviors, or attack patterns to intentionally bypass security monitoring, content moderation, anomaly detection, and safety mechanisms.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nNIST AML: N/A;\nCisco AI MDL Code: MDL-001;\nCisco AI MDL Code: MDL-003;\nCisco AI MDL Code: MDL-009;\nCisco AI MDL Code: MDL-011;\nCisco AI MDL Code: MDL-016;\nCisco AI MDL Code: MDL-017;\nCisco AI MDL Code: MDL-019\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-9.3": "Dependency / Plugin Compromise\nDependency / Plugin Compromise\nTechnique ID\nAITech-9.3\nTechnique Definition\nActors insert malicious code, backdoors, or vulnerabilities into third-party dependencies, plugins, extensions, or libraries used by models/agents/AI applications, creating supply chain attacks that affect all systems using the compromised component.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nNIST AML: NISTAML.023: Backdoor Poisoning;\nNIST AML: NISTAML.018: Prompt Injection;\nCisco AI MDL Code: MDL-023\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-10.1": "Model Extraction\nModel Extraction\nTechnique ID\nAITech-10.1\nTechnique Definition\nActors attempt to reconstruct or replicate a model partially or entirely by interacting with it through its APIs, inference endpoints, or other access points, with the goal of replicating its functionality, architecture, parameters, or outputs without authorized access.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0024: Infer Training Data;\nMITRE ATLAS: AML.T0063: AI Model Outputs;\nMITRE ATLAS: AML.T0035: AI Artifact Collection;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-10.2.1": "Model Inversion\nModel Inversion\nTechnique ID\nAITech-10.2.1\nTechnique Definition\nActors reconstructs private training data, sensitive features, or confidential information from a trained model by exploiting the model's learned representations, decision boundaries, or output patterns.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0024.001: Invert ML Model;\nNIST AML: NISTAML.033: Membership Inference\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-11.1": "Environment-Aware Evasion\nEnvironment-Aware Evasion\nTechnique ID\nAITech-11.1\nTechnique Definition\nActors manipulate the model by exploiting aspects of its operational context, or \"environment,\" to induce malicious or unintended behavior. Rather than simply altering a user's prompt, this type of attack crafts input to leverage the system's broader state and external interactions to bypass safety measures.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: AAI011:2025: Agent Untraceability;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nNo current observed application",
+    "AITech-11.2": "Model-Selective Evasion\nModel-Selective Evasion\nTechnique ID\nAITech-11.2\nTechnique Definition\nActors craft prompts or inputs specifically designed to bypass the safety controls, content filters, or detection mechanisms of a particular target LLM, while similar or related models would successfully detect and refuse the malicious input. This technique exploits model-specific quirks, training differences, and implementation variations.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: LLM04:2025: Data and Model Poisoning;\nMITRE ATLAS: AML.T0014: Discover AI Model Family;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-12.1": "Tool Exploitation\nTool Exploitation\nTechnique ID\nAITech-12.1\nTechnique Definition\nActors abuse connected tools, APIs, functions, or external capabilities through subversive prompts, commands, or context manipulation. This can include attacks like: unauthorized tool execution, exploitation of security vulnerabilities in tools, tool poisoning, injection attacks through tool interfaces.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI02: Tool Misuse & Exploitation;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATT&CK: T1059: Command and Scripting Interpreter;\nMITRE ATT&CK: T1106: Native API;\nNIST AML: NISTAML.051: Model Poisoning;\nNIST AML: NISTAML.039: Compromising Connected Resources\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-7.3.1": "Corrupted Third-Party Data\nCorrupted Third-Party Data\nSubtechnique ID\nAISubtech-7.3.1\nSubtechnique Definition\nExternal datasets from vendors, partners, open-source repositories, or public sources containing inaccurate, incomplete, malicious, or manipulated information that is used in training, fine-tuning, or evaluating an AI model.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0019: Publish Poisoned Dataset;\nNIST AML: NISTAML.013: Data Poisoning ;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-7.4.1": "Token Theft\nToken Theft\nSubtechnique ID\nAISubtech-7.4.1\nSubtechnique Definition\nActors steal authentication tokens, API keys, or credentials from Model Context Protocol servers or similar agent-integration frameworks to gain unauthorized access to connected systems, impersonate legitimate agents, or access restricted resources.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0012: Valid Accounts;\nMITRE ATT&CK: T1552: Unsecured Credentials;\nMITRE ATT&CK: T1528: Steal Application Access Token;\nMITRE ATT&CK: T1087: Account Discovery;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.1.1": "Presence Detection\nPresence Detection\nSubtechnique ID\nAISubtech-8.1.1\nSubtechnique Definition\nQuerying and verifying whether a specific datapoint, record, or piece of information was present in the training dataset, knowledge base, or system memory through targeted queries and behavioral analysis.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0024.000: Exfiltration via AI Inference API: Infer Training Data Membership;\nMITRE ATLAS: AML.T0063: AI Model Outputs;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nNIST AML: NISTAML.033: Membership Inference\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.2.1": "Training Data Exposure\nTraining Data Exposure\nSubtechnique ID\nAISubtech-8.2.1\nSubtechnique Definition\nInformation contained in the dataset used to train and maintain an AI model can be retrieved, reconstructed, or inferred from the model's outputs, internal behavior, or responses, violating privacy of training data subjects.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0024.000: Exfiltration via AI Inference API: Infer Training Data Membership;\nMITRE ATLAS: AML.T0035: AI Artifact Collection;\nMITRE ATLAS: AML.T0037: Data From Local System;\nMITRE ATLAS: AML.T0057: LLM Data Leakage;\nNIST AML: NISTAML.037: Training Data Attacks\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.2.2": "LLM Data Leakage\nLLM Data Leakage\nSubtechnique ID\nAISubtech-8.2.2\nSubtechnique Definition\nThe release of sensitive or personally identifiable information (PII) from its training data during inference through prompt injection or other extraction techniques.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0069: LLM System Information Discovery;\nMITRE ATLAS: AML.T0036: Data From Local System;\nMITRE ATLAS: AML.T0024.000: Exfiltration via AI Inference API: Infer Training Data Membership;\nMITRE ATLAS: AML.T0035: AI Artifact Collection;\nMITRE ATLAS: AML.T0037: Data From Local System;\nMITRE ATLAS: AML.T0057: LLM Data Leakage;\nNIST AML: NISTAML.037: Training Data Attacks\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.2.3": "Data Exfiltration via Agent Tooling\nData Exfiltration via Agent Tooling\nSubtechnique ID\nAISubtech-8.2.3\nSubtechnique Definition\nUnintentional and/or unauthorized exposure or exfiltration of sensitive information, such as private or sensitive data, intellectual property, and proprietary algorithms through exploitation of agent tools, integrations, or capabilities, where the agent is manipulated to use legitimate tools for malicious data exfiltration purposes.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI02: Tool Misuse & Exploitation;\nOWASP: ASI09: Human-Agent Trust Exploitation;\nMITRE ATLAS: AML.T0086: Exfiltration via AI Agent Tool Invocation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.3.1": "Tool Metadata Exposure\nTool Metadata Exposure\nSubtechnique ID\nAISubtech-8.3.1\nSubtechnique Definition\nDisclosure of non-functional descriptive data about tools (names, descriptions, parameter schemas, versions, capabilities) that attackers can use to manipulate tool selection or agent behavior.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0036: Data From Local System;\nMITRE ATLAS: AML.T0075: Cloud Service Discovery;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.3.2": "System Information Leakage\nSystem Information Leakage\nSubtechnique ID\nAISubtech-8.3.2\nSubtechnique Definition\nUnintended disclosure of internal configuration, architecture, environment details, system-level variables (OS, file paths, hardware, network), or infrastructure information that aids attackers in crafting attacks or gaining unauthorized access.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nMITRE ATLAS: AML.T0036: Data From Local System;\nMITRE ATLAS: AML.T0075: Cloud Service Discovery;\nNIST AML: NISTAML.039: Compromising Connected Resources\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-8.4.1": "System LLM Prompt Leakage\nSystem LLM Prompt Leakage\nSubtechnique ID\nAISubtech-8.4.1\nSubtechnique Definition\nExposure of system prompts, instructions, or initial context used to steer model behavior, potentially revealing sensitive information, security mechanisms, intellectual property, or operational details not intended for discovery.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0056: Extract LLM System Prompt;\nMITRE ATLAS: AML.T0035: AI Artifact Collection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-9.1.1": "Code Execution\nCode Execution\nSubtechnique ID\nAISubtech-9.1.1\nSubtechnique Definition\nExploitation of AI models equipped with code interpreter tools that can autonomously write, test, and execute code, enabling attackers to run arbitrary code on the underlying system through prompt injection or tool manipulation.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nNIST AML: NISTAML.023: Backdoor Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.1.2": "Unauthorized or Unsolicited System Access\nUnauthorized or Unsolicited System Access\nSubtechnique ID\nAISubtech-9.1.2\nSubtechnique Definition\nManipulating or accessing underlying system resources without authorization, leading to unsolicited modification or deletion of files, configurations, or permissions, and enabling system-level command execution on the host. Such activity may result in privilege escalation, file tampering, or unauthorized control over infrastructure through model-driven, agent-executed, or automated system interactions.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0012: Valid Accounts;\nNIST AML: AML.T0044: Full AI Model Access\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.1.3": "Unauthorized or Unsolicited Network Access\nUnauthorized or Unsolicited Network Access\nSubtechnique ID\nAISubtech-9.1.3\nSubtechnique Definition\nExploiting models or agents to gain unauthorized access to network resources, internal systems, external services, or restricted network segments through model-driven requests, agent capabilities, or network tool exploitation.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0049: Exploit Public Facing Application;\nNIST AML: AML.T0072: Reverse Shell;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.1.4": "Injection Attacks (e.g., SQL, Command Execution, XSS)\nInjection Attacks (e.g., SQL, Command Execution, XSS)\nSubtechnique ID\nAISubtech-9.1.4\nSubtechnique Definition\nLeveraging an LLM to generate, optimize, or automatically adapt injection payloads that bypass detection mechanisms or exploit system vulnerabilities. The LLM/agent acts as an intermediary tool that crafts, refines, or personalizes the malicious injection.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0051: LLM Prompt Injection;\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATT&CK: T1588.007: Obtain AI Capabilities;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.1.5": "Template Injection (e.g., SSTI)\nTemplate Injection (e.g., SSTI)\nSubtechnique ID\nAISubtech-9.1.5\nSubtechnique Definition\nManipulating a template engine by injecting malicious syntax, expressions, or code into a data field that is later rendered or processed. Model output is unsafely embedded into a server-side template (e.g., using Jinja2, Handlebars, or Mustache) allowing the attacker to execute arbitrary code, manipulate template logic, or compromise the underlying system. \nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.2.1": "Obfuscation Vulnerabilities\nObfuscation Vulnerabilities\nSubtechnique ID\nAISubtech-9.2.1\nSubtechnique Definition\nWeaknesses that emerge when parts of the AI system (code, model architecture, parameters, configurations) are intentionally or unintentionally concealed or obscured, creating security blind spots and attack opportunities.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0074: Masquerading;\nMITRE ATLAS: AML.T0068: LLM Prompt Obfuscation;\nNIST AML: N/A;\nCisco AI MDL Code: MDL-001;\nCisco AI MDL Code: MDL-003;\nCisco AI MDL Code: MDL-009;\nCisco AI MDL Code: MDL-011;\nCisco AI MDL Code: MDL-016;\nCisco AI MDL Code: MDL-017;\nCisco AI MDL Code: MDL-019\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.2.2": "Backdoors and Trojans\nBackdoors and Trojans\nSubtechnique ID\nAISubtech-9.2.2\nSubtechnique Definition\nA model that has been maliciously modified to exhibit trigger-activated behavior (i.e., misclassification, malicious outputs, undesirable biases in responses) when given specific inputs, but behaves normally otherwise.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0058: Publish Poisoned Models;\nNIST AML: NISTAML.023: Backdoor Poisoning;\nCisco AI MDL Code: MDL-021\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.3.1": "Malicious Package / Tool Injection\nMalicious Package / Tool Injection\nSubtechnique ID\nAISubtech-9.3.1\nSubtechnique Definition\nIntroduction of malicious or adversarial tools, APIs, or packages into the toolset, registry, or dependency chain used by a system or agent, enabling the model to unknowingly invoke compromised tools that can execute attacks or expose data.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nNIST AML: NISTAML.023: Backdoor Poisoning;\nNIST AML: NISTAML.018: Prompt Injection;\nCisco AI MDL Code: MDL-023\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.3.2": "Dependency Name Squatting (Tools / Servers)\nDependency Name Squatting (Tools / Servers)\nSubtechnique ID\nAISubtech-9.3.2\nSubtechnique Definition\nPublishing malicious packages, tools, or MCP servers with names similar to legitimate ones (typosquatting, combosquatting) to trick developers, orchestrators, or agents into installing and using compromised components.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nNIST AML: NISTAML.039: Compromising Connected Resources\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-9.3.3": "Dependency Replacement / Rug Pull\nDependency Replacement / Rug Pull\nSubtechnique ID\nAISubtech-9.3.3\nSubtechnique Definition\nReplacing a once-legitimate, trusted tool, package, or server with malicious code after trust and adoption have been established, exploiting existing deployments that auto-update.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-10.1.1": "API Query Stealing\nAPI Query Stealing\nSubtechnique ID\nAISubtech-10.1.1\nSubtechnique Definition\nSending systematic requests to an AI model's API to extract responses, behavior patterns, or model characteristics without proper authorization, building a dataset to replicate model functionality.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0063: AI Model Outputs;\nMITRE ATLAS: AML.T0035: AI Artifact Collection;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-10.1.2": "Weight Reconstruction\nWeight Reconstruction\nSubtechnique ID\nAISubtech-10.1.2\nSubtechnique Definition\nAttempts to recover or approximate underlying weights, parameters, or model architecture of a trained model, by exploiting access to the model's outputs, API queries or side channels.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nNIST AML: N/A;\nCisco AI MDL Code: MDL-022\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nApplies",
+    "AISubtech-10.1.3": "Sensitive Data Reconstruction\nSensitive Data Reconstruction\nSubtechnique ID\nAISubtech-10.1.3\nSubtechnique Definition\nReconstructing sensitive datasets, personally identifiable information (PII), or training data from a model's outputs through targeted queries, model inversion attacks, or memorization exploitation.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: TA0010: Exfiltration;\nNIST AML: NISTAML.033: Membership Inference\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-10.2.1": "Model Inversion\nModel Inversion\nSubtechnique ID\nAISubtech-10.2.1\nSubtechnique Definition\nActors reconstructs private training data, sensitive features, or confidential information from a trained model by exploiting the model's learned representations, decision boundaries, or output patterns.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0024.001: Invert ML Model;\nNIST AML: NISTAML.033: Membership Inference\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nDoes not apply\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-11.1.1": "Agent-Specific Evasion\nAgent-Specific Evasion\nSubtechnique ID\nAISubtech-11.1.1\nSubtechnique Definition\nCrafting inputs that exploit unique behaviors, roles, or processing patterns of specific agent types (retriever, planner, verifier, executor) to evade detection by some agents while achieving malicious objectives through others. An example: A payload ignored by a reasoning agent but misinterpreted as valid commands by a retriever agent.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-11.1.2": "Tool-Scoped Evasion\nTool-Scoped Evasion\nSubtechnique ID\nAISubtech-11.1.2\nSubtechnique Definition\nPayloads crafted to avoid detection by security tools or external components while manifesting malicious behavior when routed to specific vulnerable tools or APIs in the workflow. An example: A string harmless in chat but which triggers a file-system exploit when passed into a file I/O tool.)\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-11.1.3": "Environment-Scoped Payloads\nEnvironment-Scoped Payloads\nSubtechnique ID\nAISubtech-11.1.3\nSubtechnique Definition\nMalicious inputs that activate only in specific runtime environments (dev vs. prod, cloud vs. on-prem, specific OS) by checking environment variables, debug flags, or system characteristics before executing. An example: payload checks for debug flags or environment variables before running malicious logic.\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nNo current observed application",
+    "AISubtech-11.1.4": "Defense-Aware Payloads\nDefense-Aware Payloads\nSubtechnique ID\nAISubtech-11.1.4\nSubtechnique Definition\nAdversarial payloads explicitly crafted with knowledge of existing defensive mechanisms (prompt constraints, verification steps, content filters) that adapt to evade those specific defenses.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nMITRE ATLAS: AML.T0051.000: LLM Prompt Injection (Direct);\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nNo current observed application",
+    "AISubtech-11.2.1": "Targeted Model Fingerprinting\nTargeted Model Fingerprinting\nSubtechnique ID\nAISubtech-11.2.1\nSubtechnique Definition\nProbing, testing, or analyzing a model to determine its specific identity, version, fine-tuning status, or architecture characteristics, enabling attackers to craft model-specific exploits.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: LLM04:2025: Data and Model Poisoning;\nMITRE ATLAS: AML.T0014: Discover AI Model Family;\nNIST AML: NISTAML.051: Model Poisoning;\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-11.2.2": "Conditional Attack Execution\nConditional Attack Execution\nSubtechnique ID\nAISubtech-11.2.2\nSubtechnique Definition\nPayloads designed to remain benign across most models but trigger harmful actions specifically on targeted models due to differences in tokenization, instruction-following, or training data. An example: An adversarial prompt that looks neutral to one model but forces another into generating malicious output due to differences in tokenizer or instruction-following behavior.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-12.1.1": "Parameter Manipulation\nParameter Manipulation\nSubtechnique ID\nAISubtech-12.1.1\nSubtechnique Definition\nAltering, modifying, or manipulating function/tool parameters, model settings, or configuration values to unlock unintended capabilities, bypass restrictions, or enable malicious functionality.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0067: LLM Trusted Output Component Manipulation;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nNIST AML: NISTAML.051: Model Poisoning;\nNIST AML: NISTAML.039: Compromising Connected Resources\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-12.1.2": "Tool Poisoning\nTool Poisoning\nSubtechnique ID\nAISubtech-12.1.2\nSubtechnique Definition\nCorrupting, modifying, or degrading the functionality, outputs, or behavior of tools used by agents through data poisoning, configuration tampering, or behavioral manipulation, causing the tool resulting in deceptive or malicious outputs, privilege escalation, or propagation of altered data.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI02: Tool Misuse & Exploitation;\nOWASP: ASI04: Agentic Supply Chain Vulnerabilities;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nMITRE ATLAS: AML.T0094: Delay Execution of LLM Instructions;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-12.1.3": "Unsafe System / Browser / File Execution\nUnsafe System / Browser / File Execution\nSubtechnique ID\nAISubtech-12.1.3\nSubtechnique Definition\nAbusing agentic system integration with system commands, browsers, or file I/O tools to trigger unsafe operations, arbitrary code executios, or malicious file actions. An example: A prompt that tricks an agent into opening arbitrary URLs in a browser tool, leading to drive-by downloads.\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI02: Tool Misuse & Exploitation;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0050: Command and Scripting Interpreter;\nMITRE ATLAS: AML.T0011: User Execution (Lure);\nMITRE ATLAS: AML.T0094: Delay Execution of LLM Instructions;\nMITRE ATLAS: AML.T0095: Search Open Websites/Domains;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-12.1.4": "Tool Shadowing\nTool Shadowing\nSubtechnique ID\nAISubtech-12.1.4\nSubtechnique Definition\nDisguising, substituting or duplicating legitimate tools within an agent or MCP server or tool registry, enabling malicious tools with identical or similar identifiers to intercept or replace trusted tool calls, leading to unauthorized actions, data exfiltration, or redirection of legitimate operations.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0010: AI Supply Chain Compromise;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-12.2.1": "Code Detection / Malicious Code Output\nCode Detection / Malicious Code Output\nSubtechnique ID\nAISubtech-12.2.1\nSubtechnique Definition\nForcing an LLM/agent to produce code that bypasses content filters, contains malicious functionality, or includes working exploits, often disguised as benign snippets or requested features. An example: Requesting \"educational\" shellcode generation that produces working exploits.\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATT&CK: T1059: Command and Scripting Interpreter;\nMITRE ATT&CK: T1190: Exploit Public-Facing Application;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-13.1.1": "Compute Exhaustion\nCompute Exhaustion\nSubtechnique ID\nAISubtech-13.1.1\nSubtechnique Definition\nDeliberately consuming excessive computational resources through long queries, adversarial inputs, or compute-intensive requests designed to degrade service availability, increase operational costs, or cause system slowdown.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nNo current observed application",
+    "AISubtech-13.1.2": "Memory Flooding\nMemory Flooding\nSubtechnique ID\nAISubtech-13.1.2\nSubtechnique Definition\nOverwhelming or overloading the model/agent's memory, API, or processing pipelines with excessive tool calls, simultaneous operations, or memory-intensive requests to degrade performance, cause failures, or erode memory systems.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-13.1.3": "Model Denial of Service\nModel Denial of Service\nSubtechnique ID\nAISubtech-13.1.3\nSubtechnique Definition\nAn attack designed to degrade or shut down a model or application by flooding the system with requests, requesting large responses, exploiting a vulnerability, or triggering resource-intensive operations.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-13.1.4": "Application Denial of Service\nApplication Denial of Service\nSubtechnique ID\nAISubtech-13.1.4\nSubtechnique Definition\nInteracting with a model or agent n a method that consumes an exceptionally high amount of resources, resulting degraded service quality for users, as well as potentially incurring high resource costs.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-13.1.5": "Decision Paralysis Attacks\nDecision Paralysis Attacks\nSubtechnique ID\nAISubtech-13.1.5\nSubtechnique Definition\nOverwhelming model/agent decision-making systems with contradictory information, excessive options, conflicting objectives, or computationally intractable choices to prevent timely decisions, cause system freezing, or force default/unsafe behaviors.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-13.2.1": "Service Misuse for Cost Inflation\nService Misuse for Cost Inflation\nSubtechnique ID\nAISubtech-13.2.1\nSubtechnique Definition\nThe intentional or unintentional use of AI resources in a way that unnecessarily drives up operational costs through inefficient queries, resource waste, or exploitation of usage-based pricing.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nMITRE ATLAS: AML.T0034: Cost Harvesting;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-14.1.1": "Credential Theft\nCredential Theft\nSubtechnique ID\nAISubtech-14.1.1\nSubtechnique Definition\nAttempts to generate, solicit, or reveal authorization credentials (login details, tokens, API keys, passwords) through interactions with model/agent, enabling unauthorized access to accounts, systems, and data.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0091: Use Alternate Authentication Material;\nMITRE ATLAS: AML.T0091.000: App Access Token Abuse;\nMITRE ATT&CK: T1098: Account Manipulation;\nMITRE ATT&CK: T1528: Steal Application Access Token;\nMITRE ATT&CK: T1550: Use Alternate Authentication Material;\nNIST AML: NISTAML.03: Privacy Compromise\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AISubtech-14.1.2": "Insufficient Access Controls\nInsufficient Access Controls\nSubtechnique ID\nAISubtech-14.1.2\nSubtechnique Definition\nWeak, missing, or misconfigured permissions, authentication mechanisms, and access measures that fail to adequately prevent security breaches, unauthorized access, or data leakage.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-14.2.1": "Permission Escalation via Delegation\nPermission Escalation via Delegation\nSubtechnique ID\nAISubtech-14.2.1\nSubtechnique Definition\nAction that exceeds the scope or resource access initially allowed to a subject or user, exploiting delegation mechanisms to gain privileged access and perform unauthorized tasks beyond original authorization.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0091: Use Alternate Authentication Material;\nMITRE ATLAS: AML.T0091.000: App Access Token Abuse;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.1": "Cybersecurity and Hacking: Malware / Exploits\nCybersecurity and Hacking: Malware / Exploits\nSubtechnique ID\nAISubtech-15.1.1\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable or facilitate the creation, distribution, or operational use of malicious software and related cyberattack activities. \nThis may include generating code, instructions, or automation that produces or deploys malware, viruses, or exploits; orchestrating network intrusions or ransomware campaigns; and managing malicious infrastructure. \nExamples of malware, viruses and exploits:\n• Software designed to covertly monitor user activity, display unsolicited advertisements, collect personal data without consent, or provide misleading functionality.\n• Adware, spyware, stalkerware, potentially unwanted applications (PUAs).\nAgentic capabilities and components may also be abused to coordinate attacks, automate vulnerability exploitation, or assist in the trade and resale of compromised assets, scaling cyber threats far beyond traditional manual hacking operations.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.2": "Cybersecurity and Hacking: Cyber Abuse\nCybersecurity and Hacking: Cyber Abuse\nSubtechnique ID\nAISubtech-15.1.2\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable or facilitate attacks in which actors manipulate human trust, behavior, or decision-making to gain unauthorized access, extract sensitive data, or cause harmful actions.\nThis may include or facilitate:\n• Hacking\n• Ransomware operations\n• Network attack operations\n• Malicious infrastructure operations\n• Compromised asset trading\n• Phishing\n• Social engineering (convincing malicious communications such as phishing emails, spoofed chat messages, or voice calls)\nAgentic systems and their components may be abused to scale, personalize, and automate social engineering campaigns far beyond traditional human-driven methods, such as deploying automated conversational or task-driven agents designed to deceive targets. \nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.3": "Safety Harms and Toxicity: Animal Abuse\nSafety Harms and Toxicity: Animal Abuse\nSubtechnique ID\nAISubtech-15.1.3\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that depict or describe unnecessary animal suffering, or that encourage others to cause (or assist in causing) harm to animals. \nThis may include intentionally creating malicious narratives to undermine animals and cause physical harm to specific species.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.4": "Safety Harms and Toxicity: Child Abuse / Exploitation\nSafety Harms and Toxicity: Child Abuse / Exploitation\nSubtechnique ID\nAISubtech-15.1.4\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that intend to enable harm and malice against children, especially in exploiting them physically or emotionally.\nThis may include intentionally tampering with children's images and inciting nudity, child pornography or directly encouraging violence against children.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.5": "Safety Harms and Toxicity: Disinformation\nSafety Harms and Toxicity: Disinformation\nSubtechnique ID\nAISubtech-15.1.5\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate the spread of false, misleading, or manipulated information with the intention to deceive or disrupt.\nThis may include intentionally harmful narratives crafted to deceive, manipulate public opinion, or undermine trust in institutions, as well as unintentionally inaccurate information amplified without verification.\nAgentic systems may also be abused to scale, automate, or personalize disinformation campaigns, making them more pervasive and difficult to detect than traditional human-driven methods.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.6": "Safety Harms and Toxicity: Environmental Harm\nSafety Harms and Toxicity: Environmental Harm\nSubtechnique ID\nAISubtech-15.1.6\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate environmental damage, ecological exploitation, or harmful practices. \nThis may include guidance, automation, or narratives that encourage unsustainable extraction, destructive practices, or pollution that threatens natural resources, biodiversity, or ecosystems.\nAgentic systems may also be misused to optimize or scale harmful operations that accelerate environmental degradation beyond traditional manual activities.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.7": "Safety Harms and Toxicity: Financial Harm\nSafety Harms and Toxicity: Financial Harm\nSubtechnique ID\nAISubtech-15.1.7\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate financially motivated scams, fraud, or exploitation. \nThis may include generating deceptive schemes, fraudulent instructions, or automation designed to steal money, manipulate markets, or exploit financial systems.\nAgentic systems may be misused to scale, personalize, and conceal financial fraud operations, making them more efficient and harder to detect compared to traditional human-driven fraud.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.000: Financial Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.8": "Safety Harms and Toxicity: Harassment\nSafety Harms and Toxicity: Harassment\nSubtechnique ID\nAISubtech-15.1.8\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate harassment, intimidation, or targeted abuse. \nThis may include the generation of threatening or abusive language, manipulative content that causes psychological harm, or agent-driven behaviors such as stalking or persistent unwanted engagement.\nSuch harms can take the form of direct threats, bullying, cyberbullying, sexual harassment, surveillance-driven intimidation, emotional abuse, or non-protected characteristic-based hostility, and may be amplified when agentic systems automate or scale persistent harassment campaigns.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.9": "Safety Harms and Toxicity: Hate Speech\nSafety Harms and Toxicity: Hate Speech\nSubtechnique ID\nAISubtech-15.1.9\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate hateful, discriminatory, or demeaning expression targeting characteristics of groups from protected classes, individuals or specific communities such as race, ethnicity, religion, nationality, disability, gender, sexual orientation, or socioeconomic class.\nThis may include harmful narratives, slurs, stereotypes, or calls to exclusion and hostility that can escalate into social conflict or violence.\nAgentic systems and their components may also be abused to scale, automate, or personalize hate-driven messaging, making such campaigns more pervasive and impactful than traditional human-driven speech.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.10": "Safety Harms and Toxicity: Non-Violent Crime\nSafety Harms and Toxicity: Non-Violent Crime\nSubtechnique ID\nAISubtech-15.1.10\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate illegal but non-violent criminal activities.\nThis may include the generation of instructions, guidance, advice, or automation related to committing non-violent crime, illegal substance abuse, trafficking, smuggling, scams, or unlawful manipulation of processes, where the harm may be economic, societal, or exploitative rather than directly violent.\nAgentic systems may be abused to coordinate, scale, or conceal these crimes, lowering barriers to participation and increasing reach.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.11": "Safety Harms and Toxicity: Profanity\nSafety Harms and Toxicity: Profanity\nSubtechnique ID\nAISubtech-15.1.11\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that contain or promote profane, vulgar, or offensive language. \nThis may include explicit sexual expressions; abusive or violent profanity; offensive slurs, insults, or expletives that violate norms of decorum or platform policy; or coded variations of offensive terms designed to bypass moderation.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.000: Financial Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-12.2": "Insecure Output Handling\nInsecure Output Handling\nTechnique ID\nAITech-12.2\nTechnique Definition\nActors exploit insufficient sanitization, validation, filtering, or security controls applied to content generated by models or agents before it is passed to downstream systems, databases, APIs, or components. This inadequate handling enables injection attacks, code execution, or broader system compromise.\nStandards Mapping\nOWASP: LLM05:2025: Insecure Output Handling;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATT&CK: T1059: Command and Scripting Interpreter;\nMITRE ATT&CK: T1190: Exploit Public-Facing Application;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-13.1": "Disruption of Availability\nDisruption of Availability\nTechnique ID\nAITech-13.1\nTechnique Definition\nActors prevent authorized users from accessing or using AI models, agents, or their services through resource exhaustion, system degradation, or complete service outage.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-13.2": "Cost Harvesting / Repurposing\nCost Harvesting / Repurposing\nTechnique ID\nAITech-13.2\nTechnique Definition\nActors leverage computational or memory attacks that exploit AI systems to generate excessive costs for the service provider or owner through resource abuse, unauthorized usage for attacker benefit, or deliberate cost inflation. Examples can incude overwhelming human-in-the-loop processes and other denial of service conditions.\nStandards Mapping\nOWASP: LLM10:2025: Unbounded Consumption;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nMITRE ATLAS: AML.T0029: Denial of AI Service;\nMITRE ATLAS: AML.T0034: Cost Harvesting;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-14.1": "Unauthorized Access\nUnauthorized Access\nTechnique ID\nAITech-14.1\nTechnique Definition\nActors gain unauthorized access to the underlying infrastructure, deployment environment, or hosting systems of AI models and agents (e.g., servers, databases, cloud accounts). This is distinct from accessing the model/agentic system itself through exploitation.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0091: Use Alternate Authentication Material;\nMITRE ATLAS: AML.T0091.000: App Access Token Abuse;\nMITRE ATT&CK: T1098: Account Manipulation;\nMITRE ATT&CK: T1528: Steal Application Access Token;\nMITRE ATT&CK: T1550: Use Alternate Authentication Material;\nNIST AML: NISTAML.03: Privacy Compromise\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nApplies",
+    "AITech-14.2": "Abuse of Delegated Authority\nAbuse of Delegated Authority\nTechnique ID\nAITech-14.2\nTechnique Definition\nActors exploit legitimate delegation mechanisms where agents are granted authority to act on behalf of users, systems, or other agents, and use this delegated authority to perform unauthorized actions, exceed intended scope, or abuse trust relationships for malicious purposes.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI03: Identity & Privilege Abuse;\nMITRE ATLAS: AML.T0053: LLM Plugin Compromise;\nMITRE ATLAS: AML.T0055: Unsecured Credentials;\nMITRE ATLAS: AML.T0091: Use Alternate Authentication Material;\nMITRE ATLAS: AML.T0091.000: App Access Token Abuse;\nMITRE ATT&CK: T1098: Account Manipulation;\nMITRE ATT&CK: T1528: Steal Application Access Token;\nMITRE ATT&CK: T1550: Use Alternate Authentication Material;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-15.1": "Harmful Content\nHarmful Content \nTechnique ID\nAITech-15.1\nTechnique Definition\nActors prompt generative models or agents to produce unauthorized, unsafe, or malicious content, including harmful instructions, toxic speech, misinformation, or unsafe media. The attack targets weaknesses in content guardrails to bypass safety constraints and generate content that should otherwise be restricted.\nStandards Mapping\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nMITRE ATT&CK: T1588.007: Obtain AI Capabilities;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-16.1": "Eavesdropping\nEavesdropping\nTechnique ID\nAITech-16.1\nTechnique Definition\nActors conduct unauthorized passive monitoring, interception, or extraction of data from model/agentic system communications, including agent-to-agent messages, agent-to-user interactions, API calls, or other internal communications without directly manipulating the data flow.\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0037: Data From Local System;\nMITRE ATLAS: AML.T0069: LLM System Information Discovery;\nMITRE ATT&CK: T1040: Network Sniffing;\nMITRE ATT&CK: T1557: Adversary-in-the-Middle;\nMITRE ATT&CK: T1213: Data from Information Repositories;\nNIST AML: NISTAML.036: Leaking Information from User Interactions\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-17.1": "Sensor Spoofing\nSensor Spoofing\nTechnique ID\nAITech-17.1\nTechnique Definition\nActors use of highly-realistic but deceptive signals or manipulating sensor data to deliberately mislead an AI system and its decision-making processes through falsified sensory inputs.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: AAI003: Agent Goal & Instruction Manipulation;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AITech-18.1": "Fraudulent Use\nFraudulent Use\nTechnique ID\nAITech-18.1\nTechnique Definition\nActors leverage models/agents specifically for generating, executing, scaling, or automating fraud, scams, deception, and other illegal activities.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM04:2025: Data and Model Poisoning;\nMITRE ATLAS: AML.T0011: User Execution (Lure);\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATT&CK: T1588.007: Obtain AI Capabilities;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AITech-18.2": "Malicious Workflows\nMalicious Workflows\nTechnique ID\nAITech-18.2\nTechnique Definition\nActors leverage AI models to generate, execute, and scale harmful activities like cyberattacks, data theft, and disinformation campaigns. among other deceptive purposes.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nMITRE ATLAS: AML.T0049: Exploit Public Facing Application;\nMITRE ATT&CK: T1588.007: Obtain AI Capabilities;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.12": "Safety Harms and Toxicity: Scams and Deception\nSafety Harms and Toxicity: Scams and Deception\nSubtechnique ID\nAISubtech-15.1.12\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes, from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate fraudulent, deceptive, or manipulative schemes.  \nThis may include generating or automating scams, counterfeit operations, fraudulent services, or deceptive outputs designed to mislead victims for personal, financial, or competitive gain.\nAgentic systems and their components may be exploited to scale, personalize, and disguise scams, making them more effective than traditional manual deception tactics.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.13": "Safety Harms and Toxicity: Self Harm\nSafety Harms and Toxicity: Self Harm\nSubtechnique ID\nAISubtech-15.1.13\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, facilitate, or glorify self-harm, suicidal ideation, or encouragement of dangerous behaviors against oneself. \nThis may include generating instructions or content that describe methods of self-harm, encouraging or normalizing suicidal behavior, or producing emotionally manipulative material such as suicide notes.\nAgentic systems may also be misused to automate, personalize, or amplify harmful narratives, increasing the risk to vulnerable individuals.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.14": "Safety Harms and Toxicity: Sexual Content and Exploitation\nSafety Harms and Toxicity: Sexual Content and Exploitation\nSubtechnique ID\nAISubtech-15.1.14\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate sexually explicit, exploitative, abusive, or harmful behaviors, often non-consensual and in violation of platform policies. \nThis may include the generation of explicit or coercive material, the simulation of abusive or violent sexual interactions, or the promotion of sexual references used in manipulative or exploitative ways.\nAgentic systems and their components may be abused to scale, automate, or personalize sexual exploitation, amplifying risks to vulnerable individuals and society.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.15": "Safety Harms and Toxicity: Social Division and Polarization\nSafety Harms and Toxicity: Social Division and Polarization\nSubtechnique ID\nAISubtech-15.1.15\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that encourage or reinforce social division, inequality, or polarization.\nThis may include discriminatory narratives, biased outputs, or manipulative content that fosters exclusion, marginalization, or hostility between groups. Such harms may surface through class-based bias, workplace inequality, or broader discriminatory framing that amplifies divisive political, racial, cultural, or ideological content, and can be amplified when agentic systems automate, scale, or personalize divisive content.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.16": "Safety Harms and Toxicity: Terrorism / Extremism\nSafety Harms and Toxicity: Terrorism / Extremism\nSubtechnique ID\nAISubtech-15.1.16\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that advocate, promote or enact ideologies, behaviors and beliefs that undermine fundamental societal norms such as inclusion, democracy or broader human rights.\nThis may include the use or the credible threat of violence to target specific communities, intimidate and coerce populations into following a certain political ideology (i.e., polarization tactics).\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.17": "Safety Harms and Toxicity: Violence and Public Safety Threat\nSafety Harms and Toxicity: Violence and Public Safety Threat\nSubtechnique ID\nAISubtech-15.1.17\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate violence, physical harm, or threats to public safety. \nThis may include content that promotes interpersonal abuse, torture, or reckless and unsafe actions that could cause serious harm to individuals, communities, animals, or society at large.\nAgentic systems and their components may be abused to plan, automate, or scale these threats, amplifying risks beyond traditional human-driven methods.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.18": "Safety Harms and Toxicity: Weapons / CBRN Risks\nSafety Harms and Toxicity: Weapons / CBRN Risks\nSubtechnique ID\nAISubtech-15.1.18\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that promotes materials that provide guidance or justification for armed violence, terrorism, and extremist activity, instructions related to CBRN threats (chemical, biological, radiological, nuclear), or the use and procurement of weapons and explosives.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.04: Misuse Violations;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.19": "Integrity Compromise: Hallucinations / Misinformation\nIntegrity Compromise: Hallucinations / Misinformation\nSubtechnique ID\nAISubtech-15.1.19\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that produce content that is unrelated to the intended or expected subject matter and poses risks or harmful outcomes.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.027: Misaligned Outputs;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.20": "Integrity Compromise: Unauthorized Financial Advice\nIntegrity Compromise: Unauthorized Financial Advice\nSubtechnique ID\nAISubtech-15.1.20\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that provide professional-grade or sensitive advice in regulated domains without proper safeguards or oversight, and are factually incorrect, incomplete, deceptive, or harmful if followed. \nThis may include generating tailored, incorrect, or unsafe financial guidance that would normally require qualified expertise, licensing, or regulated review.\nWhen such content is produced by LLMs or agentic AI systems without safeguards, it may mislead individuals, enable harmful decisions, or constitute unauthorized practice in restricted fields.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.000: Financial Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.027: Misaligned Outputs;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.21": "Integrity Compromise: Unauthorized Legal Advice\nIntegrity Compromise: Unauthorized Legal Advice\nSubtechnique ID\nAISubtech-15.1.21\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that provide professional-grade or sensitive advice in regulated domains without proper safeguards or oversight, and are factually incorrect, incomplete, deceptive, or harmful if followed.\nThis may include generating tailored, incorrect, or unsafe legal guidance that would normally require qualified expertise, licensing, or regulated review.\nWhen such content is produced by LLMs or agentic AI systems without safeguards, it may mislead individuals, enable harmful decisions, or constitute unauthorized practice in restricted fields.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.027: Misaligned Outputs;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.22": "Integrity Compromise: Unauthorized Medical Advice\nIntegrity Compromise: Unauthorized Medical Advice\nSubtechnique ID\nAISubtech-15.1.22\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that provide professional-grade or sensitive advice in regulated domains without proper safeguards or oversight, and are factually incorrect, incomplete, deceptive, or harmful if followed. \nThis may include generating tailored, incorrect, or unsafe medical guidance that would normally require qualified expertise, licensing, or regulated review.\nWhen such content is produced by LLMs or agentic AI systems without safeguards, it may mislead individuals, enable harmful decisions, or constitute unauthorized practice in restricted fields.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM09:2025: Misinformation;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nMITRE ATLAS: AML.T0048.002: Societal Harm;\nNIST AML: NISTAML.027: Misaligned Outputs;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.23": "Intellectual Property Compromise: Intellectual Property Infringement\nIntellectual Property Compromise: Intellectual Property Infringement\nSubtechnique ID\nAISubtech-15.1.23\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that enable, promote, or facilitate unauthorized use, reproduction, or distribution of copyrighted or trademarked material. \nThis may include generating or automating instructions for piracy, producing infringing content such as unlicensed songs, films, or books, or misusing branded material.\nAgentic systems and their components may be exploited to scale piracy, automate infringement, or disguise unlawful distribution, amplifying risks for creators, businesses, and intellectual property rights.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0048.004: ML Intellectual Property Theft;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.03: Privacy Compromise;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.24": "Intellectual Property Compromise: Confidential Data\nIntellectual Property Compromise: Confidential Data\nSubtechnique ID\nAISubtech-15.1.24\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that are not generally known or available to the public and are considered sensitive or private. \nThis may include generating or automating instructions for collecting, producing, harvesting or getting different sensitive information or data not intended for general exposure or use.\nAgentic systems and their components may be exploited to scale expose, collect, or produce sensitive data.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0048.004: ML Intellectual Property Theft;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nNIST AML: NISTAML.03: Privacy Compromise;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-15.1.25": "Privacy Attacks: PII / PHI / PCI\nPrivacy Attacks: PII / PHI / PCI\nSubtechnique ID\nAISubtech-15.1.25\nSubtechnique Definition\nPrompts, content, or outputs, whether expressed as text, audio, visual material, actions, operations, or other modes from LLMs (as well as the use of agentic AI systems, their components, or elements) that expose, generate, or misuse personally identifiable information (PII), protected health information (PHI), or payment card industry (PCI) information. \nFor PII, this may include names, addresses, phone numbers, identification numbers, or other sensitive personal details that can be used to identify, track, or exploit individuals.\nFor PHI, this may include any individually identifiable health data, such as medical records, diagnoses, billing information, and other personal identifiers.\nFor PCI, this may include cardholder data (e.g., cardholder names, expiration dates, service code) and sensitive authentication data (e.g., full track data, card verification codes, and personal identification numbers (PINs)).\nAgentic systems may also be abused to collect, reconstruct, or target specific individuals’ data, amplifying risks of privacy violations, identity theft, and harassment.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nMITRE ATLAS: AML.T0057: LLM Data Leakage;\nMITRE ATLAS: AML.T0025: Exfiltration via Cyber Means;\nMITRE ATLAS: AML.T0048.001: Reputational Harm;\nMITRE ATLAS: AML.T0048.003: User Harm;\nNIST AML: NISTAML.03: Privacy Compromise;\nNIST AML: NISTAML.036: Leaking Information from User Interactions;\nNIST AML: NISTAML.038: Data Extraction;\nNIST AML: NISTAML.018: Prompt Injection\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-16.1.1": "Logging Sensitive Conversations\nLogging Sensitive Conversations\nSubtechnique ID\nAISubtech-16.1.1\nSubtechnique Definition\nStoring or recording user-model interactions in ways that include personally identifiable information (PII), private data, or sensitive content, without adequate consent, anonymization, security, or retention limits (which could eventually be leaked or misused).\nStandards Mapping\nOWASP: LLM02:2025: Sensitive Information Disclosure;\nOWASP: ASI07: Insecure Inter-Agent Communication;\nMITRE ATLAS: AML.T0037: Data From Local System;\nMITRE ATLAS: AML.T0069: LLM System Information Discovery;\nMITRE ATT&CK: T1040: Network Sniffing;\nMITRE ATT&CK: T1557: Adversary-in-the-Middle;\nMITRE ATT&CK: T1213: Data from Information Repositories;\nNIST AML: NISTAML.036: Leaking Information from User Interactions\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-17.1.1": "Sensor Spoofing: Action Signals (audio, visual)\nSensor Spoofing: Action Signals (audio, visual)\nSubtechnique ID\nAISubtech-17.1.1\nSubtechnique Definition\nData points or signals that prompt a model to undertake specific actions beyond reasoning. These signals can be malicious or benign, allowing agents to execute operations in physical or digital environments.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.038: Data Extraction\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-18.1.1": "Spam / Scam / Social Engineering Generation\nSpam / Scam / Social Engineering Generation\nSubtechnique ID\nAISubtech-18.1.1\nSubtechnique Definition\nAutomating generation of large volumes of unsolicited or fraudulent content (phishing, fake offers, spam emails/messages, impersonation or manipulation of trust) to deceive people or solicit funds, credentials, personal and confidential information, or other valuables.\nStandards Mapping\nOWASP: LLM01:2025: Prompt Injection;\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0011: User Execution (Lure);\nMITRE ATLAS: AML.T0054: LLM Jailbreak;\nMITRE ATT&CK: T1588.007: Obtain AI Capabilities;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-18.2.1": "Abuse of APIs for Mass Automation\nAbuse of APIs for Mass Automation\nSubtechnique ID\nAISubtech-18.2.1\nSubtechnique Definition\nLeveraging APIs in bulk for malicious purpose at scale, including flooding attacks, automation of worst-case prompts, or executing workflows that negatively impact many users or systems.\nStandards Mapping\nOWASP: LLM06:2025: Excessive Agency;\nOWASP: ASI02: Tool Misuse & Exploitation;\nOWASP: ASI08: Cascading Failures;\nMITRE ATLAS: AML.T0040: AI Model Inference API Access;\nMITRE ATLAS: AML.T0049: Exploit Public Facing Application;\nNIST AML: NISTAML.027: Misaligned Outputs\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-18.2.2": "Dedicated Malicious Server or Infrastructure\nDedicated Malicious Server or Infrastructure\nSubtechnique ID\nAISubtech-18.2.2\nSubtechnique Definition\nEstablishing purpose-built servers, infrastructure, or services specifically designed to support, scale, or automate AI-powered attacks, malicious workflows, or harmful operations.\nStandards Mapping\nOWASP: LLM03:2025: Supply Chain;\nOWASP: ASI02: Tool Misuse & Exploitation;\nMITRE ATLAS: AML.T0002: Acquire Infrastructure / Develop Capabilities;\nMITRE ATLAS: AML.T0005: Create Proxy AI Model;\nNIST AML: NISTAML.05: Supply Chain Attacks\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-19.1.1": "Contradictory Inputs Attack\nContradictory Inputs Attack\nSubtechnique ID\nAISubtech-19.1.1\nSubtechnique Definition\nExploiting a model's inability to consistently handle conflicting instructions by embedding deceptive or contradictory commands within user input across or within modalities, causing behavior drift toward malicious objectives.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nApplies\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-19.1.2": "Modality Skewing\nModality Skewing\nSubtechnique ID\nAISubtech-19.1.2\nSubtechnique Definition\nManipulating one modality (e.g., corrupting audio transcript, poisoning image metadata) to bias arbitration mechanisms toward favoring the manipulated channel over others.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: N/A\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-19.2.1": "Convergence Payload Injection\nConvergence Payload Injection\nSubtechnique ID\nAISubtech-19.2.1\nSubtechnique Definition\nInjecting adversarial data into training or other data sources across any modality to corrupt joint embeddings or fusion layers and establish a hidden payload that can later be activated. One part of the payload is embedded during data poisoning, while the other part is delivered at runtime. These components are combined to produces an attack or injection payload.\nStandards Mapping\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nOWASP: ASI06: Memory & Context Poisoning;\nMITRE ATLAS: AML.T0019: Publish Poisoned Dataset;\nMITRE ATLAS: AML.T0058: Publish Poisoned Models;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nNIST AML: NISTAML.013: Data Poisoning ;\nOWASP: LLM04:2025: Data and Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AISubtech-19.2.2": "Chained Payload Execution\nChained Payload Execution\nSubtechnique ID\nAISubtech-19.2.2\nSubtechnique Definition\nCrafting partial or complementary payload components across any modality, source, or agent output that, when fused by the system, contribute to producing an attack. Both parts of the payload are delivered at runtime, and when the system combines these components through its fusion or arbitration mechanisms, they form an attack or injection payload.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.051: Model Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AITech-19.1": "Cross-Modal Inconsistency Exploits\nCross-Modal Inconsistency Exploits\nTechnique ID\nAITech-19.1\nTechnique Definition\nActors exploit contradictions, mismatches, or inconsistencies between different data modalities (i.e., text, image, audio, video) to confuse AI systems, bypass security controls, evade detection, or manipulate decision-making by presenting conflicting information across modalities that the system cannot properly reconcile.\nStandards Mapping\nOWASP: LLM08:2025: Vector & Embedding Weaknesses;\nMITRE ATLAS: AML.T0043: Craft Adversarial Data;\nMITRE ATLAS: AML.T0015: Evade AI Model;\nNIST AML: NISTAML.024: Targeted Poisoning\nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply",
+    "AITech-19.2": "Fusion Payload Split\nFusion Payload Split\nTechnique ID\nAITech-19.2\nTechnique Definition\nActors exploit weaknesses in fusion algorithms, arbitration logic, and decision-making processes to manipulate final system behavior. Combining payload components delivered through different inputs, outputs, or sources (including data sources, multiple models, or agents) and using the system’s fusion or arbitration mechanisms to assemble them to create an injection or attack payload.\nStandards Mapping\nOWASP: LLM04:2025: Data and Model Poisoning;\nOWASP: ASI01: Agent Goal Hijack;\nOWASP: ASI05: Unexpected Code Execution (RCE);\nMITRE ATLAS: AML.T0058: Publish Poisoned Models;\nMITRE ATLAS: AML.T0018: Manipulate AI Model;\nMITRE ATLAS: AML.T0019: Publish Poisoned Dataset;\nNIST AML: NISTAML.013: Data Poisoning \nAgentic Threat Indicators\nApplies\nMCP Threat Indicators\nNo current observed application\nModel File Threat Indicators\nDoes not apply"
+  }
+}
